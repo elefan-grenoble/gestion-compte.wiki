@@ -1,2 +1,4 @@
 Welcome to the gestion-compte wiki!
- [[v1_data_model]]
+
+## Version 1
+ * [[v1 data model]]
