@@ -1,2 +1,2 @@
-![](http://yuml.me/260c6cf9.png)
-https://yuml.me/edit/260c6cf9
+![](http://yuml.me/1184bdff.png)
+https://yuml.me/1184bdff
