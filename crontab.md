@@ -1,1 +1,0 @@
-php bin/console app:shift-generate $(date -d "+28 days" +%Y-%m-%d)
