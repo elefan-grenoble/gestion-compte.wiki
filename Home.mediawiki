@@ -1,0 +1,26 @@
+Ce wiki décrit les principales fonctionnalités de "l'espace membre" pour les administrateurs.
+
+Pour un support de formation, des procédures pour bénévoles voir par exemple celles de [https://drive.google.com/drive/folders/1YmYZLrChTG57Zg0KnW6QBDdkXGLJSMEc?usp=sharing: Breizhicoop]
+
+Ce wiki est écrit en MediaWiki
+
+= Répertoire pour les membres =
+== Son profil ==
+== Les co-titulaires ==
+== Les badges ==
+== Les commissions ==
+== Les tâches ==
+== Les nouveautés ==
+== Les événements ==
+== Les liens rapides ==
+
+= Fonctionnalités par rôle =
+== Gestion des utilisateurs ==
+== Gestion des créneaux ==
+== Gestion des procédures (nouveautés) ==
+== Gestion finance ==
+== Administrateur ==
+== Super Admin ==
+
+
+
