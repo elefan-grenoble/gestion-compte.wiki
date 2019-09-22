@@ -15,7 +15,10 @@ La gestion des personnes qui ne sont pas membre de l'organisation, mais associé
 
 == [[Les badges]] ==
 L'attribution de badges et leur lecture.
-L'espace membre permet avec un rasperie Pi de créé un lecteur de badge qui affiche si la personne est à jour de son bénévolat.
+L'espace membre permet avec un rasberie Pi de créé un lecteur de badge qui affiche si la personne est à jour de son bénévolat.
+
+== [[Le boitier à clefs]] ==
+Permet de gérer un boitier à clefs dont le code chance à chaque jour
 
 == [[Les commissions]] ==
 Gestion des membres de commission
