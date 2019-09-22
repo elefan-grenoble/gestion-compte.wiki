@@ -1,0 +1,6 @@
+Il est possible pour les membres d'être dans une commission. Il n'est pas possible de gérer plusieurs commission, même s'il est possible de les inscrire.
+
+Cet interface permet de : 
+* Définir une adresse mail de contact avec une description du groupe
+* D'indiquer la prochaine réunion
+* D'ajouter des membres et de définir des "admins de commission" qui pourront eux aussi éditer les informations.
