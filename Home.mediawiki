@@ -19,6 +19,7 @@ Sur un profil d'utilisateur peuvent être remplis les champs suivants :
 * (Commission dans un menu déroulant, plusieurs choix peuvent être choisis)
 * Date d'adhésion : montant, mode de paiement, date, utilisateur qui enregistre 
 
+Pour le fonctionnement de la saisis des adhésions, voir la section [[#Gestion des utilisateurs]]
 
 == Les co-titulaires ==
 == Les badges ==
