@@ -1,4 +1,4 @@
-Cette page décrit le fonctionnement global des créneaux et des plannings.
+Cette page décrit le fonctionnement général des créneaux et des plannings.
 
 Globalement, un administrateur génère des créneaux dans le planning. Celui-ci est construit selon des "postes de bénévolats" dans lequel on choisit des membres ayant des formations (ou pas).
 
@@ -19,8 +19,13 @@ Ce sont les types de créneaux sur lequel s'inscrivent les membres. On leur donn
 
 Par exemple à Breizhicoop : épicerie, compta, réception marchandise, formation intégration, grand ménage
 
+Voici [[https://ibb.co/SV03BBS|un exemple]] de planning depuis la page d'accueil 
+
 = Générer des créneaux =
 
 == La semaine type ==
+Depuis cet interface, on peut organiser une semaine type à partir duquel on génère les créneaux pour la période souhaite. C'est ici qu'on configure le nombre de bénévoles, avec quelles formations et poste de bénévoles.
 
 == Les créneaux ponctuels ==
+Il est possible de créer un créneau ponctuel à partir d'une interface simplifiée.
+Pour l'instant, celle-ci ne permet que de générer une place pour un seul bénévole. On peut cependant faire "retour arrière" pour régénérer le même créneau.
