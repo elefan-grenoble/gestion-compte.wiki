@@ -1,3 +1,5 @@
 Associé à un boiter à clefs, ont peut gérer la sécurité du local comme suit :
-1.  24h avant son créneau, un membres peut voir le code 
-2.  À la fin de son créneau, il change le code du boîtier et l'indique dans l'espace membre pour le suivant.
+
+1. 24h avant son créneau, un membres peut voir le code 
+
+2. À la fin de son créneau, il change le code du boîtier et l'indique dans l'espace membre pour le suivant.
