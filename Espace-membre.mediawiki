@@ -6,36 +6,47 @@ Ce wiki est écrit en MediaWiki
 
 = Répertoire pour les membres =
 == [[Son profil]] ==
-Sur un profil d'utilisateur peuvent être remplis les champs suivants :
-* email
-* prénom
-* nom
-* téléphone
-* rue
-* rue 2
-* code postal
-* ville
-* (formation dans un menu déroulant, plusieurs choix peuvent être choisis)
-* (Commission dans un menu déroulant, plusieurs choix peuvent être choisis)
-* Date d'adhésion : montant, mode de paiement, date, utilisateur qui enregistre 
+Les informations à saisir sur une fiche de membres
 
-Pour le fonctionnement de la saisis des adhésions, voir la section [[https://github.com/elefan-grenoble/gestion-compte/wiki/Espace-membre#gestion-des-utilisateurs|Gestion des utilisateurs]]
+== [[Les co-titulaires]] ==
+Le fonctionnement des cotitulaires
 
-== Les co-titulaires ==
-== Les badges ==
-== Les commissions ==
-== Les tâches ==
-== Les nouveautés ==
-== Les événements ==
-== Les liens rapides ==
+== [[Les badges]] ==
+L'attribution de badges et leur lecture.
+L'espace membre permet avec un rasperie Pi de créé un lecteur de badge qui affiche si la personne est à jour de son bénévolat.
+
+== [[Les commissions]] ==
+Gestion des membres de commission
+
+== [[Les tâches]] ==
+Gestion des tâches par commission
+
+== [[Les événements]] ==
+Annoncer des événements et même organiser des AG
+
+== [[Les liens rapides]] ==
+Personnalisation du menu principal pour y ajouter des liens externes
 
 = Fonctionnalités par rôle =
-== Gestion des utilisateurs ==
-== Gestion des créneaux ==
-== Gestion des procédures (nouveautés) ==
-== Gestion finance ==
-== Administrateur ==
-== Super Admin ==
+Cette section décrit les fonctionnalités auxquelles ont accès les différents niveaux d'administrateurs.
+
+== [[Gestion des utilisateurs]] ==
+Inscription de nouveaux membres et leur gestion dans le répertoire
+
+== [[Gestion des créneaux]] ==
+Description de l'interface pour choisir un créneau (membre "normal") et pour les administrateurs
+
+== [[Gestion des procédures (nouveautés)]] ==
+Page pour gérer les nouvelles procédures
+
+== [[Gestion finance]] ==
+Permet de consulter les adhésions
+
+== [[Administrateur]] ==
+Action sensible comme la génération de créneaux
+
+== [[Super Admin]] ==
+Options supplémentaires pour configurer l'outil et ajouter des rôles
 
 
 
