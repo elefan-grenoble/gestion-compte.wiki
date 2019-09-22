@@ -1,0 +1,8 @@
+Ce rôle est unique et il se paramètre à partir du fichier de config.
+Il permet toutes les fonctionnalités et en plus de :
+
+* Importer/exporter les membres
+* Créé des événements
+* Ajouter un admin et consulter la liste des admins
+* Gérer les clients oauth
+* Ajouter les liens depuis le menu 
