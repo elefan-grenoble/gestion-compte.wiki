@@ -1,4 +1,4 @@
-Les cotitulaires sont des personnes qui ne sont pas membre de l'organisation, mais associé à un autre membre.
+Les bénéfiaires (ou co-titulaire) sont des personnes qui ne sont pas membre de l'organisation, mais associé à un autre membre.
 
 Dans le fonctionnement de l'Éléfàn, ces personnes doivent aussi faire 3h de bénévolat tous les 28 jours.
 
