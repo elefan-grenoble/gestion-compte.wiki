@@ -1,3 +1,4 @@
+= Ses informations =
 Sur un profil d'utilisateur peuvent être remplis les champs suivants :
 * email
 * prénom
@@ -13,4 +14,10 @@ Sur un profil d'utilisateur peuvent être remplis les champs suivants :
 
 Pour le fonctionnement de la saisis des adhésions, voir la section [[Gestion des utilisateurs]]
 
+= Geler son compte =
+Quand un membre part en vacance, il lui est possible de geler son compte pour un cycle complet. Il ne lui a pas débité d'heure pour ce cycle.
+Il peut le dégeler quand il le souhaite.
+
+
+= Gestion en mode asso/coop =
 L'outil ne permet pas encore une véritable gestion en mode coopérative, par exemple il est configuré pour recevoir chaque année un renouvellement d'adhésion et ne permet pas de saisir le type de part sociale
