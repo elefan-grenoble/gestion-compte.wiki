@@ -1,8 +1,8 @@
 Cette page décrit le fonctionnement global des créneaux et des plannings.
 
-Globalement, un administrateur génère des créneaux dans le planning. Celui-ci est construit selon des "postes de bénévolats" dans lequel on choisis des membres ayant des formations (ou pas).
+Globalement, un administrateur génère des créneaux dans le planning. Celui-ci est construit selon des "postes de bénévolats" dans lequel on choisit des membres ayant des formations (ou pas).
 
-Par exemple, lundi de 13-16h sur le poste "épicerie" il y a 3 bénévoles avec la formation "intégration" et un ayant la formation "bénévole ressource".
+Par exemple, lundi de 13-16h sur le poste "épicerie" il y a 3 bénévoles avec la formation "intégration" et 1 ayant la formation "bénévole ressource".
 
 = Les rôles =
 Ce sont les accès donnés aux membres sur la plateforme. Ils sont attribués par le superadmin
