@@ -6,6 +6,20 @@ Ce wiki est écrit en MediaWiki
 
 = Répertoire pour les membres =
 == Son profil ==
+Sur un profil d'utilisateur peuvent être remplis les champs suivants :
+* email
+* prénom
+* nom
+* téléphone
+* rue
+* rue 2
+* code postal
+* ville
+* [formation dans un menu déroulant, plusieurs choix peuvent être choisis]
+* [Commission dans un menu déroulant, plusieurs choix peuvent être choisis]
+* Date d'adhésion : montant, mode de paiement, date, utilisateur qui enregistre 
+
+
 == Les co-titulaires ==
 == Les badges ==
 == Les commissions ==
