@@ -1,6 +1,9 @@
 Ce rôle cumule tous les précédents : gestions de membres, des nouveautés et des finances.
+
 Il permet certaines fonctionnalités en plus : 
-* [[Organiser les créneaux|https://github.com/elefan-grenoble/gestion-compte/wiki/Organisation-des-cr%C3%A9neaux]]
+* Gérer les commissions et les formations
+* joindre deux comptes
+* Organiser les créneaux : [[voir fonctionnement ici|https://github.com/elefan-grenoble/gestion-compte/wiki/Organisation-des-cr%C3%A9neaux]]
 * Voir les codes du boitier à clefs
 * Voir les événements passés et les procurations, mais pas créer d'événement
 * Générer un widget
