@@ -5,7 +5,7 @@ Pour un support de formation, des procédures pour bénévoles voir par exemple 
 Ce wiki est écrit en MediaWiki
 
 = Répertoire pour les membres =
-== Son profil ==
+== [[Son profil]] ==
 Sur un profil d'utilisateur peuvent être remplis les champs suivants :
 * email
 * prénom
