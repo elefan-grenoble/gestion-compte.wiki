@@ -1,0 +1,7 @@
+
+
+Quand un membre à le role_user_manager il peut gérer les adhérents : 
+1. Consulter et éditer la liste des membres 
+2. Enregistrer des adhésions
+
+Ces rôles sont attribués par le superadmin et sont a distinguer des formations et des
