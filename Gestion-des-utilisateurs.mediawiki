@@ -1,7 +1,14 @@
+Quand un membre à le role "gestion des utilisateurs" il peut : 
 
+== Consulter et éditer la liste des membres ==
+À partir de cette page, on peut consulter toutes les fiches de membres et les modifier
+On peut aussi, avec l'outil de filtre, trier les membres en fonction de plusieurs caractéristiques, exporter un fichier CSV ou encore leur envoyer un mail.
 
-Quand un membre à le role_user_manager il peut gérer les adhérents : 
-1. Consulter et éditer la liste des membres 
-2. Enregistrer des adhésions
+== Enregistrer des adhésions ==
+Sur cette page, plusieurs options sont possibles :
+* Enregistrer un nouvelle adhésion en remplissant tous les champs de la fiche.
+* Faire une adhésion rapide : on renseigne seulement une adresse email et le paiement, ensuite c'est le membre qui rempli sa fiche.
+* Éditer un adhérent
+* Relancer les adhésions expirés (l'expiration est paramétrable)
+* Ajouter un post-it : cela permet d'informer les personnes qui font les adhésions.
 
-Ces rôles sont attribués par le superadmin et sont a distinguer des formations et des
