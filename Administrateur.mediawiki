@@ -11,4 +11,5 @@ Il permet certaines fonctionnalités en plus :
 ** le message qui s'affiche lorsque les membres présentent leur badge
 ** l'email de rappel d'un créneau
 ** l'email de bienvenu
+** [[Modifier la page d'accueil]]
 * Créé des modèles d'email.
