@@ -1,3 +1,5 @@
+_à mettre à jour_
+
 ## Fonctions "Admin"
 
 (some features in video (18 sept 2018))
