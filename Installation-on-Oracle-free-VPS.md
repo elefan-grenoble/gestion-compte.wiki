@@ -1,20 +1,13 @@
 Auteur: Sylvain Martin
 Date: 29-jul-2022
 
-- [[#Introduction|Introduction]]
-- [[#Instance creation|Instance creation]]
-	- [[#Instance creation#Route creation|Route creation]]
-- [[#Environment Installation|Environment Installation]]
-	- [[#Environment Installation#User & group|User & group]]
-	- [[#Environment Installation#PHP, Apache, MariaDB|PHP, Apache, MariaDB]]
-	- [[#Environment Installation#Web site code source|Web site code source]]
-		- [[#Web site code source#Code source download|Code source download]]
-		- [[#Web site code source#Composer|Composer]]
-		- [[#Web site code source#Database and assets|Database and assets]]
-- [[#DNS registrar|DNS registrar]]
-- [[#Apache configuration|Apache configuration]]
-- [[#Mailcatcher|Mailcatcher]]
-- [[#parameters.yml|parameters.yml]]
+- [Introduction](#Introduction)
+- [Instance creation](#Instance-creation)
+- [Environment Installation](#Environment-Installation)
+- [DNS registrar](#DNS-registrar)
+- [Apache configuration](#Apache-configuration)
+- [Mailcatcher](#Mailcatcher)
+- [parameters.yml](#parameters.yml)
 
 ## Introduction
 
