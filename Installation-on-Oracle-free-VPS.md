@@ -24,8 +24,9 @@ The official documentation is quiet exhaustive :
 
 when register and connected (they ask for a credit card number, but do not charge). one can "create a VM Instance" (in the *compute* category).
 
-![[Creat_instance_oracle_cloud_1.png]]
-![[Creat_instance_oracle_cloud_2.png]]
+![Creat_instance_oracle_cloud_1](https://user-images.githubusercontent.com/31699829/209190474-9099e5da-22c3-4f09-bf23-fe0319eb91e1.png)
+![Creat_instance_oracle_cloud_2](https://user-images.githubusercontent.com/31699829/209190503-b193785b-f6fa-4d10-af9e-c9719f1a19e6.png)
+
 
 Do not forget to upload or download a ssh key. It is need for the remote connection later.
 
@@ -35,7 +36,7 @@ To connect to this instance, a ssh toot is needed. for the Linux user no problem
 
 to allow the external connection, routes has to be defined.  once again [the official](https://docs.oracle.com/en-us/iaas/developer-tutorials/tutorials/apache-on-ubuntu/01oci-ubuntu-apache-summary.htm?Highlight=install%20apach) documentation is clear enough. (one can allow also the ports 8080 ad 8000 to be able to use the dev server)
 
-![[routes_for_oracle_cloud.png]]
+![routes_for_oracle_cloud](https://user-images.githubusercontent.com/31699829/209190723-e62924e7-4c62-471d-8637-7367ecf8b987.png)
 
 The Ubuntu firewall is disabled by default. However, you still need to update your `iptables` configuration to allow HTTP traffic. Update `iptables` with the following commands. The commands add a rule to allow HTTP traffic and saves the changes to the `iptables` configuration files.
 ```shell
