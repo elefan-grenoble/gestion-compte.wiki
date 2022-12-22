@@ -314,3 +314,46 @@ And the last step is to configure the Symphony parameters ``app/config/parameter
     site_name: 'Espace membre @ MyLocalCoop'
     project_name: 'My Local Coop'
     project_url: 'http://elefan.example.org'
+    main_color: null  
+    local_currency_name: 'monnaie locale'  
+    place_local_ip_address: '127.0.0.1,192.168.0.x'  
+    wiki_keys_url: null  
+    registration_duration: '1 year'  
+    registration_every_civil_year: false  
+    helloasso_registration_campaign_url: 'https://www.helloasso.com/associations/my-local-coop/adhesions/re-adhesion'  
+    helloasso_campaign_id: null  
+    helloasso_api_key: null  
+    helloasso_api_password: null  
+    helloasso_api_base_url: 'https://api.helloasso.com/v3/'  
+    due_duration_by_cycle: 180  
+    min_shift_duration: 90  
+    cycle_duration: '28 days'  
+    cycle_type: 'abcd'  
+    maximum_nb_of_beneficiaries_in_membership: 2  
+    new_users_start_as_beginner: true  
+    allow_extra_shifts: true  
+    max_time_in_advance_to_book_extra_shifts: '3 days'  
+    display_gauge: true  
+    use_fly_and_fixed: true  
+    time_after_which_members_are_late_with_shifts: -9  
+    reserve_new_shift_to_prior_shifter: true  
+    forbid_shift_overlap_time: 30  
+    display_name_shifters: false  
+    use_card_reader_to_validate_shifts: true  
+    max_time_at_end_of_shift: 0  
+    logging.mattermost.enabled: false  
+    logging.mattermost.level: critical  
+    logging.mattermost.url: 'http://mattermost.yourcoop.local'  
+    logging.mattermost.channel: null  
+    logging.swiftmailer.enabled: false  
+    logging.swiftmailer.level: critical  
+    logging.swiftmailer.recipient: null  
+    code_generation_enabled: true  
+    display_freeze_account: true  
+    display_keys_shop: true  
+    display_freeze_account_false_message: 'Le gel de compte n''est pas autorisé.'  
+    profile_display_task_list: true  
+    profile_display_time_log: true  
+    swipe_card_logging: true  
+    swipe_card_logging_anonymous: true  
+    display_swipe_cards_settings: true
