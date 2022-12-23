@@ -1,8 +1,5 @@
 # Development environment installation on Windows (WIP)
 
-Auteur: Sylvain Martin
-Date: 31-jul-2022
-
 ## 1.1. XAMP (Apache, PHP and MariaDB)
 
 Télécharger XAMPP sur le [site officiel](https://sourceforge.net/projects/xampp/) , l’Espace Membre tourne su PHP7, donc télécharger la dernière sous version de PHP7 (en février 2022, c’est la 7.4.27). Installer là dans C:\\XAMPP
@@ -24,5 +21,23 @@ php composer-setup.php --version=2.2.17
 Then use composer to install all the package. if no app/config/parameters.yml exist it will ask you some parameters
 ```shell
 php composer.phar install --no-dev
+```
+## MySQL first start
+
+Start MySQL (1) and open the Shell (2) in XAMMP
+![XAMP_MySQL_first_start](https://user-images.githubusercontent.com/31699829/209396471-90410736-b120-485a-9485-c963e6ec5f3d.png)
+
+
+Then create the database (``secret`` the password):
+
+```shell
+mysql -uroot -psecret -e "DROP DATABASE IF EXISTS symfony;"
+mysql -uroot -psecret -e "CREATE DATABASE IF NOT EXISTS symfony;"
+mysql -uroot -psecret symfony < backup.sql
+```
+
+you may want to add a command at the top of your database dump to avoid cast issues with UT8 
+```SQL
+SET NAMES utf8mb4;
 ```
 
