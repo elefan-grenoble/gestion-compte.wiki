@@ -30,7 +30,7 @@ when register and connected (they ask for a credit card number, but do not charg
 
 Do not forget to upload or download a ssh key. It is need for the remote connection later.
 
-To connect to this instance, a ssh toot is needed. for the Linux user no problems, for the windows user powershell can do it or some tool like [MobzXterm](https://mobaxterm.mobatek.net/](https://mobaxterm.mobatek.net/).
+To connect to this instance, a ssh toot is needed. for the Linux user no problems, for the windows user powershell can do it or some tool like [MobzXterm](https://mobaxterm.mobatek.net/).
 
 ### Route creation
 
