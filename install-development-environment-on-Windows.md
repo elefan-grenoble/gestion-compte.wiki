@@ -91,15 +91,16 @@ Listen 8000
 and in the virtual host configuration file ``C:\xampp\apache\conf\extra\httpd-vhosts.conf``
 
 ```conf
-<VirtualHost *:8000>
-    DocumentRoot C:/path/to/the/project/folder/gestion-compte/web
+<VirtualHost *:80>
+    DocumentRoot C:/Users/smartin/Documents/Personnel/elefan/gestion-compte/web
     ServerName membres.yourcoop.local:8000
-	SetEnv APPLICATION_ENV "development"
+	DirectoryIndex /app_dev.php
+	SetEnv APPLICATION_ENV "dev"
 	
-	<Directory "C:/path/to/the/project/folder/gestion-compte/web">
-        DirectoryIndex app.php
+	<Directory "C:/Users/smartin/Documents/Personnel/elefan/gestion-compte/web">
+        DirectoryIndex app_dev.php
         Require all granted 
-		FallbackResource /app_dev.php
+	FallbackResource /app_dev.php
     </Directory>
 	
 </VirtualHost>
