@@ -47,8 +47,6 @@ php composer.phar install --no-dev
 php bin/console assets:install                           
 ```
 
-
-
 ## MailHog
 
 [MailHog](https://github.com/mailhog/MailHog)is an email testing tool that makes it easy to install and configure a local email server. MailHog sets up a fake SMTP server. It can be download on its [GitHub webpage](https://github.com/mailhog/MailHog/releases/). Just download the last version for Windows and copy it in ``C:/xampp/sendmail/`` and for connivance rename it as ``mailhog.exe``.
@@ -126,6 +124,26 @@ sendmail_path = "C:/xampp/sendmail/mailhog.exe sendmail"
 
 ; Add X-PHP-Originating-Script: that will include uid of the script followed by the filename
 mail.add_x_header=On
+
+; PHP's default character set is set to UTF-8.
+; http://php.net/default-charset
+default_charset="UTF-8"
+
+; PHP internal character encoding is set to empty.
+; If empty, default_charset is used.
+; http://php.net/internal-encoding
+internal_encoding="UTF-8"
+
+; PHP input character encoding is set to empty.
+; If empty, default_charset is used.
+; http://php.net/input-encoding
+input_encoding ="UTF-8"
+
+; PHP output character encoding is set to empty.
+; If empty, default_charset is used.
+; See also output_buffer.
+; http://php.net/output-encoding
+output_encoding="UTF-8"
 
 ```
 ## MySQL first start
