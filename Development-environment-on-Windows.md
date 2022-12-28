@@ -149,7 +149,7 @@ input_encoding ="UTF-8"
 output_encoding="UTF-8"
 
 ```
-## MySQL first start
+## MySQL/MariaDB first start
 
 Start MySQL (1) and open the Shell (2) in XAMMP
 
@@ -160,8 +160,7 @@ Then create the database (``secret`` the password):
 ```shell
 mysql -uroot -psecret -e "DROP DATABASE IF EXISTS symfony;"
 mysql -uroot -psecret -e "CREATE DATABASE IF NOT EXISTS symfony;"
-mysql -uroot -p --default-character-set=utf8mb4 database
-mysql -uroot -psecret symfony < backup.sql
+mysql -uroot -psecret --default-character-set=utf8mb4 symfony < backup.sql
 ```
 
 you may want to add a command at the top of your database dump to avoid cast issues with UT8: 
