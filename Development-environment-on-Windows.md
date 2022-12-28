@@ -124,7 +124,10 @@ sendmail_path = "C:/xampp/sendmail/mailhog.exe sendmail"
 
 ; Add X-PHP-Originating-Script: that will include uid of the script followed by the filename
 mail.add_x_header=On
+```
+In addition, to be compatible with UTF8, on has to change the following configuration too:
 
+```ini
 ; PHP's default character set is set to UTF-8.
 ; http://php.net/default-charset
 default_charset="UTF-8"
