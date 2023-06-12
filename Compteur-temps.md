@@ -8,6 +8,8 @@ Chaque compte-membre a un compteur temps. Il récapitule tous les créneaux effe
 
 ## Comment ca se passe
 
+> Code : voir surtout [TimeLogEventListener](https://github.com/elefan-grenoble/gestion-compte/blob/master/src/AppBundle/EventListener/TimeLogEventListener.php)
+
 ### Les paramètres
 
 Le comportement du compteur temps peut varier en fonction des paramètres choisis par l'épicerie.
@@ -22,15 +24,18 @@ Le comportement du compteur temps peut varier en fonction des paramètres choisi
 
 #### Si l'épicerie ne valide pas les créneaux
 
-`use_card_reader_to_validate_shifts = false`
+> use_card_reader_to_validate_shifts = false
 
 |Action|Effet|Détails techniques|
 |---|---|---|
 |Réservation d'un créneau (par un membre ou un admin)|le compteur temps est incrémenté de la durée du créneau|1.&nbsp;`shift_book` ou `shift_book_admin`<br>2.&nbsp;`ShiftBookedEvent`<br>3.&nbsp;`TimeLogEventListener:onShiftBooked`<br>4.&nbsp;`TimeLog::TYPE_SHIFT_VALIDATED`|
+|Libération d'un créneau|le log de temps correspondant au créneau initialement réservé est supprimé du compteur temps|1. `shift_free` ou `shift_free_admin`<br>2. `ShiftFreedEvent`<br>3. `TimeLogEventListener:onShiftFreed`<br>4. suppression du log de temps correspondant|
+|Suppression d'un créneau||
+|Fin de cycle||
 
 #### Si l'épicerie valide les créneaux
 
-`use_card_reader_to_validate_shifts = true`
+> use_card_reader_to_validate_shifts = true
 
 Comment s'effectue la validation ?
 - par une badgeuse (voir le fichier [CardReaderController](https://github.com/elefan-grenoble/gestion-compte/blob/master/src/AppBundle/Controller/CardReaderController.php))
@@ -40,4 +45,8 @@ Comment s'effectue la validation ?
 |Action|Effet|Détails techniques|
 |---|---|---|
 |Réservation d'un créneau (par un membre ou un admin)|pas d'action sur le compteur temps|1. `shift_book` ou `shift_book_admin`<br>2. `ShiftBookedEvent`<br>3. `TimeLogEventListener:onShiftBooked`|
+|Libération d'un créneau|le créneau n'a pas encore été effectué, pas d'action sur le compteur temps|1. `shift_free` ou `shift_free_admin`<br>2. `ShiftFreedEvent`<br>3. `TimeLogEventListener:onShiftFreed`|
 |Validation d'un créneau|le compteur temps est incrémenté de la durée du créneau|1.&nbsp;`shift_validate_admin` (ou CardReaderController)<br>2.&nbsp;`ShiftValidatedEvent`<br>3.&nbsp;`TimeLogEventListener:onShiftValidated`<br>4.&nbsp;`TimeLog::TYPE_SHIFT_VALIDATED`|
+|Invalidation d'un créneau (ça peut arriver)|le compteur temps est décrémenté de la durée du créneau|1.&nbsp;`shift_validate_admin`<br>2.&nbsp;`ShiftInvalidatedEvent`<br>3.&nbsp;`TimeLogEventListener:onShiftInvalidated`<br>4.&nbsp;`TimeLog::TYPE_SHIFT_INVALIDATED`||
+|Suppression d'un créneau||
+|Fin de cycle||
