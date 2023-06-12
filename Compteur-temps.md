@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [En quelques mots](#en-quelques-mots)
+- [Comment ca se passe](#comment-ca-se-passe)
+  - [Les paramètres](#les-param%C3%A8tres)
+  - [Les actions](#les-actions)
+    - [Si l'épicerie ne valide pas les créneaux](#si-l%C3%A9picerie-ne-valide-pas-les-cr%C3%A9neaux)
+    - [Si l'épicerie valide les créneaux](#si-l%C3%A9picerie-valide-les-cr%C3%A9neaux)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## En quelques mots
 
 Chaque compte-membre a un compteur temps. Il récapitule tous les créneaux effectués par cycle.
