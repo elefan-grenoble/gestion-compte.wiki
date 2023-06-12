@@ -29,6 +29,7 @@ Le comportement du compteur temps peut varier en fonction des paramètres choisi
 |Paramètre|Détail|Exemple de valeur|
 |---|---|---|
 |`due_duration_by_cycle`|Le nombre d'heures de bénévolat nécessaires par cycle|`180` (3h)|
+|`max_time_at_end_of_shift`|à compléter||
 |`use_card_reader_to_validate_shifts`|Les créneaux sont-ils validés par une badgeuse (ou similaire) ? Si `true`, un créneau est considéré comme validé si il a bien été effectué|`true` `false`|
 |`use_time_log_saving`|La possibilité de mettre du "temps" de côté (épargne). Voir l'issue [#684](https://github.com/elefan-grenoble/gestion-compte/issues/684)|`true` `false`|
 
