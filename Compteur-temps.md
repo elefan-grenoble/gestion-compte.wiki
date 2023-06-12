@@ -4,15 +4,18 @@
 - [En quelques mots](#en-quelques-mots)
 - [Comment ca se passe](#comment-ca-se-passe)
   - [Les paramètres](#les-param%C3%A8tres)
-  - [Les actions](#les-actions)
+  - [Les actions de réservation](#les-actions-de-r%C3%A9servation)
     - [Si l'épicerie ne valide pas les créneaux](#si-l%C3%A9picerie-ne-valide-pas-les-cr%C3%A9neaux)
     - [Si l'épicerie valide les créneaux](#si-l%C3%A9picerie-valide-les-cr%C3%A9neaux)
+  - [Les actions à la fin de cycle](#les-actions-%C3%A0-la-fin-de-cycle)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## En quelques mots
 
-Chaque compte-membre a un compteur temps. Il récapitule tous les créneaux effectués par cycle.
+Chaque compte-membre a un compteur temps. Il joue plusieurs rôles :
+- récapituler tous les créneaux effectués par cycle
+- à chaque fin de cycle, régulariser les surplus éventuels de bénévolat
 
 |Récapitulatif sur son espace membre|En détails|
 |---|---|
@@ -33,7 +36,9 @@ Le comportement du compteur temps peut varier en fonction des paramètres choisi
 |`use_card_reader_to_validate_shifts`|Les créneaux sont-ils validés par une badgeuse (ou similaire) ? Si `true`, un créneau est considéré comme validé si il a bien été effectué|`true` `false`|
 |`use_time_log_saving`|La possibilité de mettre du "temps" de côté (épargne). Voir l'issue [#684](https://github.com/elefan-grenoble/gestion-compte/issues/684)|`true` `false`|
 
-### Les actions
+### Les actions de réservation
+
+actions possibles sur un créneau (et impactant le compteur temps) : réserver, libérer, valider, invalider, supprimer
 
 #### Si l'épicerie ne valide pas les créneaux
 
@@ -44,7 +49,6 @@ Le comportement du compteur temps peut varier en fonction des paramètres choisi
 |Réservation d'un créneau (par un membre ou un admin)|le compteur temps est incrémenté de la durée du créneau|1.&nbsp;`shift_book` ou `shift_book_admin`<br>2.&nbsp;`ShiftBookedEvent`<br>3.&nbsp;`TimeLogEventListener:onShiftBooked`<br>4.&nbsp;`TimeLog::TYPE_SHIFT_VALIDATED`|
 |Libération d'un créneau|le log de temps correspondant au créneau initialement réservé est supprimé du compteur temps|1. `shift_free` ou `shift_free_admin`<br>2. `ShiftFreedEvent`<br>3. `TimeLogEventListener:onShiftFreed`<br>4. suppression du log de temps correspondant|
 |Suppression d'un créneau||
-|Fin de cycle||
 
 #### Si l'épicerie valide les créneaux
 
@@ -62,4 +66,9 @@ Comment s'effectue la validation ?
 |Validation d'un créneau|le compteur temps est incrémenté de la durée du créneau|1.&nbsp;`shift_validate_admin` (ou CardReaderController)<br>2.&nbsp;`ShiftValidatedEvent`<br>3.&nbsp;`TimeLogEventListener:onShiftValidated`<br>4.&nbsp;`TimeLog::TYPE_SHIFT_VALIDATED`|
 |Invalidation d'un créneau (ça peut arriver)|le compteur temps est décrémenté de la durée du créneau|1.&nbsp;`shift_validate_admin`<br>2.&nbsp;`ShiftInvalidatedEvent`<br>3.&nbsp;`TimeLogEventListener:onShiftInvalidated`<br>4.&nbsp;`TimeLog::TYPE_SHIFT_INVALIDATED`||
 |Suppression d'un créneau||
-|Fin de cycle||
+
+### Les actions à la fin de cycle
+
+La commande [CycleStartCommand](https://github.com/elefan-grenoble/gestion-compte/blob/master/src/AppBundle/Command/CycleStartCommand.php) est responsable de créer un `MemberCycleEndEvent` au début du cycle (ou à chaque fin du cycle, ca dépend comment vous voyez les choses :) de chaque membre.
+
+à compléter
