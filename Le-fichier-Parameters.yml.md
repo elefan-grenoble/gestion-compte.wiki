@@ -1,5 +1,6 @@
 ### Les paramètres du fichier parameters.yml
 L'application Gestion des Comptes 
+
 Le comportement de l'application peut varie en fonction des paramètres choisis par l'épicerie.
 
 |Paramètre|Détail|Exemple de valeur|
