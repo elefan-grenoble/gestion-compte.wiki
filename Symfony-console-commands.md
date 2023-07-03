@@ -19,6 +19,7 @@ php bin/console cache:clear
 
 ## Anonymizing the data base 
 A script helps to anonymizing the database by replacing the first and last name, the email, the physical address (street, zip code and city) and the phone number of each beneficiary. But it does not change the message text exchanged with the beneficiaries.
+The script also updates the Commission table (name and description)
 
 ```shell
 php bin/console app:anonymize
