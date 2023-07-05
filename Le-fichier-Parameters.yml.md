@@ -126,15 +126,6 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`registration_duration`|Durée de l'adhésion 	|`'1 year'`|	année	|
 |`registration_every_civil_year`|L'adhésion doit-elle être renouvellé à chaque nouvelle année civile ?	|`false`|	true / false	|
 
-**Inscription via Helloasso**
-|Paramètre|Détail |Exemple de valeur |Note |
-|---|---|---|---|
-|`helloasso_registration_campaign_url`|URL de la campagne d'adhésions HelloAsso								|`http://www.helloasso.com /associations /my-local-coop/adhesions/re-adhesion`|		|
-|`helloasso_campaign_id	`|ID  de la campagne d'adhésions HelloAsso||		|
-|`helloasso_api_key`|Clé de la campagne d'adhésions HelloAsso||		|
-|`helloasso_api_password`|Mot de passe de la campgne d'adhésions HelloAsso||		|
-|`helloasso_api_base_url`|Version des APIs HelloAsso|`https://api.helloasso.com/v3/`||
-
 **Créneaux (# Shifting configuration)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
@@ -222,6 +213,17 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`use_time_log_saving`|La possibilité de mettre du "temps" de côté (épargne). Voir l'issue [#684](https://github.com/elefan-grenoble/gestion-compte/issues/684)|`false`|true / false	|
 |`time_log_saving_shift_free_min_time_in_advance_days`|	|`null	`|jours	|
 
+**# Divers**
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+|`code_generation_enabled`||`true`||
+|`display_freeze_account`|pour autoriser les membres à geler eux-même leur compte|` true`|true / false	|
+|`display_freeze_account_false_message`|Message affiché quand le gel du compte n'est pas autorisé|`"Le gel de compte n'est pas autorisé."`|texte|
+
+**Boite à clé (# Key Shop)**
+|`display_keys_shop`|Si l'épicerie utilise la boite à clé|`true	`|true / false	|	
+
+* Liens avec les autres applications*
 
 **Mattermost : messagerie instantanée**
 |Paramètre|Détail |Exemple de valeur |Note |
@@ -238,15 +240,16 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`logging.swiftmailer.level	`|		|`'critical'`|		|
 |`logging.swiftmailer.recipient	`|		|`~`||
 
-**# Divers**
+**Inscription via Helloasso**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`code_generation_enabled`||`true`||
-|`display_freeze_account`|pour autoriser les membres à geler eux-même leur compte|` true`|true / false	|
-|`display_freeze_account_false_message`|Message affiché quand le gel du compte n'est pas autorisé|`"Le gel de compte n'est pas autorisé."`|texte|
+|`helloasso_registration_campaign_url`|URL de la campagne d'adhésions HelloAsso								|`http://www.helloasso.com /associations /my-local-coop/adhesions/re-adhesion`|		|
+|`helloasso_campaign_id	`|ID  de la campagne d'adhésions HelloAsso||		|
+|`helloasso_api_key`|Clé de la campagne d'adhésions HelloAsso||		|
+|`helloasso_api_password`|Mot de passe de la campgne d'adhésions HelloAsso||		|
+|`helloasso_api_base_url`|Version des APIs HelloAsso|`https://api.helloasso.com/v3/`||
 
-**Boite à clé (# Key Shop)**
-|`display_keys_shop`|Si l'épicerie utilise la boite à clé|`true	`|true / false	|			
+		
 
 
 
