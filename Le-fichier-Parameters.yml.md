@@ -221,6 +221,8 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`display_freeze_account_false_message`|Message affiché quand le gel du compte n'est pas autorisé|`"Le gel de compte n'est pas autorisé."`|texte|
 
 **Boite à clé (# Key Shop)**
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
 |`display_keys_shop`|Si l'épicerie utilise la boite à clé|`true	`|true / false	|	
 
 Liens avec les autres applications
