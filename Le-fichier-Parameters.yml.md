@@ -20,6 +20,5 @@ Le comportement de l'application peut varier en fonction des paramètres choisis
 ||`database_name`|Nom de la base de données	|	 symfony||
 ||` database_user`|Utilisateur de la base de données|	 root	|	|
 ||`database_password`|Mot de passe de l'utilisateur| 	 secret	| 	|
-|Database path||||
-  				
+|Database path|||| 				
 ||#database_path`| |'%kernel.project_dir%/var/data/data.sqlite'|	A compléter si utilisation de pdo_sqlite	|
