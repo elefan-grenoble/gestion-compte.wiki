@@ -11,11 +11,14 @@ Le comportement de l'application peut varier en fonction des paramètres choisis
 |`use_time_log_saving`|La possibilité de mettre du "temps" de côté (épargne). Voir l'issue [#684](https://github.com/elefan-grenoble/gestion-compte/issues/684)|`true` `false`|
 
 
-|Groupe|Paramètre|Description |Valeurs |			
-|--|--|--|--|
-|Database||||	
-||`database_host`|Serveur de bases de données||	
-||`database_port`|Port du serveur de bases de données	|	3306	|
-||`database_name`|Nom de la base de données	|	 symfony|
-||` database_user`|Utilisateur de la base de données|	 root	|	
-||`database_password`|Mot de passe de l'utilisateur| 	 secret	| 	
+
+|Groupe|Paramètre|Description |Exemple de valeur |Note |			
+|Database||||
+||`database_host`|Serveur de bases de données|database|	|
+||`database_port`|Port du serveur de bases de données	|	3306	||
+||`database_name`|Nom de la base de données	|	 symfony||
+||` database_user`|Utilisateur de la base de données|	 root	|	|
+||`database_password`|Mot de passe de l'utilisateur| 	 secret	| 	|
+|Database path||||
+  				
+||#database_path`| |'%kernel.project_dir%/var/data/data.sqlite'|	A compléter si utilisation de pdo_sqlite	|
