@@ -223,7 +223,8 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Boite à clé (# Key Shop)**
 |`display_keys_shop`|Si l'épicerie utilise la boite à clé|`true	`|true / false	|	
 
-* Liens avec les autres applications*
+Liens avec les autres applications
+----------------------------------
 
 **Mattermost : messagerie instantanée**
 |Paramètre|Détail |Exemple de valeur |Note |
