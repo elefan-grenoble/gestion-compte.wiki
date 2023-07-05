@@ -165,12 +165,12 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`use_card_reader_to_validate_shifts	`|	l'épicerie valide les créneaux effectuées par le membre (via la badgeuse ou l'administrateur) 	|`	 false	`|	true / false	|
 |`use_time_log_saving	`|	La possibilité de mettre du "temps" de côté (épargne).	|`	 false	`|	true / false	|
 
-**Evenements (# Events)
+**Evenements (# Events)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`max_event_proxy_per_member	`|	permet de configurer le nombre maximal de procurations qu'un membre peut porter 	|`	1	`|	nombre	|
 
-**Configuration du profil (# Profile configuration)
+**Configuration du profil (# Profile configuration)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`profile_display_task_list	`|pour cacher le bouton "Tâches en cours" du profil des membres.	|`	 true	`|	true / false	|
@@ -183,59 +183,69 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`user_account_enabled_icon`|Icone utilisée pour les comptes activés	|`	 '☑'	`|		|
 |`user_account_enabled_material_icon	`|Icone utilisée pour les comptes ???	|`	 'devices'	`|		|
 
-**Configuration d'un membre (# Member configuration)**
+**Configuration de l'affichage **
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-	|`		`|	Configuration de l'affichage 	|`		`|		|
-|		|`		`|	Ou trouver la doc de ces codes ? 	|`		`|		|
-|		|`	    member_withdrawn_icon	`|		|`	 '∅'	`|		|
-|		|`	    member_withdrawn_material_icon	`|		|`	 'block'	`|		|
-|		|`	    member_withdrawn_background_color	`|		|`	 rgba(255, 50, 0, 0.2)	`|		|
-|		|`	    member_frozen_icon	`|		|`	 '❄️'	`|		|
-|		|`	    member_frozen_material_icon	`|		|`	 'ac_unit'	`|		|
-|		|`	    member_frozen_background_color	`|		|`	 rgba(0, 138, 255, 0.1)	`|		|
-|		|`	    member_exempted_icon	`|		|`	 '☂'	`|		|
-|		|`	    member_exempted_material_icon	`|		|`	 'beach_access'	`|		|
-|		|`	    member_exempted_background_color	`|		|`	 rgb(0, 150, 136, 0.1)	`|		|
-|		|`	    member_registration_missing_icon	`|		|`	 '$'	`|		|
-|		|`	    member_registration_missing_material_icon	`|		|`	 'attach_money'	`|		|
-|		|`	    member_registration_missing_background_color	`|		|`	 rgb(0, 150, 136, 0.1)	`|		|
-|		|`		`|		|`		`|		|
-|	    # Beneficiary configuration	|`		`|		|`		`|		|
-|		|`		`|	Ou trouver la doc de ces codes ? 	|`		`|		|
-|		|`	    beneficiary_main_icon	`|		|`	 '⚐'	`|		|
-|		|`	    beneficiary_new_icon	`|		|`	 '★'	`|		|
-|		|`	    beneficiary_flying_icon	`|		|`	 '✈'	`|		|
-|		|`		`|		|`		`|		|
-|	    # Swipe card configuration	|`		`|	Configuration de la badgeuse	|`		`|		|
-|		|`	    swipe_card_logging	`|	Mise en place du scan du badge à l'entrée de l'épicerie	|`	 true	`|	true / false	|
-|		|`	    swipe_card_logging_anonymous	`|	Permet de garder un historique de chaque passage de badge 	|`	 true	`|	true / false	|
-|		|`	    display_swipe_cards_settings	`|	Permet au membre de consulter son historique 	|`	 true	`|	true / false	|
-|		|`		`|		|`		`|		|
-|	    # Fly and fixed	|`		`|		|`		`|		|
-|		|`	    fly_and_fixed_allow_fixed_shift_free	`|		|`	 false	`|		|
-|		|`		`|		|`		`|		|
-|	    # Time log saving	|`		`|	Compte epargne	|`		`|		|
-|		|`	    time_log_saving_shift_free_min_time_in_advance_days	`|		|`	 null	`|	jours	|
-|		|`		`|		|`		`|		|
-|	 # mattermost	|`		`|	Messagerie instantanée 	|`		`|		|
-|		|`	    logging.mattermost.enabled	`|		|`	 false	`|		|
-|		|`	    logging.mattermost.level	`|		|`	 'critical'	`|		|
-|		|`	    logging.mattermost.url	`|		|`	http://mattermost.yourcoop.local'	`|		|
-|		|`	    logging.mattermost.channel	`|		|`	 ~	`|		|
-|		|`		`|		|`		`|		|
-|	 #swiftmailer	|`		`|	Plugin Symfony d'envoi de mail	|`		`|		|
-|		|`	    logging.swiftmailer.enabled	`|		|`	 false	`|	true /false	|
-|		|`	    logging.swiftmailer.level	`|		|`	 'critical'	`|		|
-|		|`	    logging.swiftmailer.recipient	`|		|`	 ~	`|		|
-|		|`		`|		|`		`|		|
-|	# Divers	|`		`|		|`		`|		|
-|		|`	    code_generation_enabled	`|		|`	 true	`|		|
-|		|`	    display_freeze_account	`|	 pour autoriser les membres à geler eux-même leur compte	|`	 true	`|	true / false	|
-|		|`	    display_freeze_account_false_message	`|	Message affiché quand le gel du compte n'est pas autorisé	|`	 "Le gel de compte n'est pas autorisé."	`|	texte	|
-|		|`		`|		|`		`|		|
-|	# Key Shop	|`		`|		|`		`|		|
-|		|`	    display_keys_shop	`|	Si l'épicerie utilise la boite à clé 	|`	 true	`|	true / false	|			
+||	Configuration de l'affichage d'un membre 	|||
+|`	    member_withdrawn_icon	`|		|`	 '∅'	`|		|
+|`	    member_withdrawn_material_icon	`|		|`	 'block'	`|		|
+|`	    member_withdrawn_background_color	`|		|`	 rgba(255, 50, 0, 0.2)	`|		|
+|`	    member_frozen_icon	`|		|`	 '❄️'	`|		|
+|`	    member_frozen_material_icon	`|		|`	 'ac_unit'	`|		|
+|`	    member_frozen_background_color	`|		|`	 rgba(0, 138, 255, 0.1)	`|		|
+|`	    member_exempted_icon	`|		|`	 '☂'	`|		|
+|`	    member_exempted_material_icon	`|		|`	 'beach_access'	`|		|
+|`	    member_exempted_background_color	`|		|`	 rgb(0, 150, 136, 0.1)	`|		|
+|`	    member_registration_missing_icon	`|		|`	 '$'	`|		|
+|`	    member_registration_missing_material_icon	`|		|`	 'attach_money'	`|		|
+|`	    member_registration_missing_background_color	`|		|`	 rgb(0, 150, 136, 0.1)	`|		|
+||Configuration pour l'affichage d'un bénéficiaire (# Beneficiary configuration)||
+|`	    beneficiary_main_icon	`|		|`	 '⚐'	`|		|
+|`	    beneficiary_new_icon	`|		|`	 '★'	`|		|
+|`	    beneficiary_flying_icon	`|		|`	 '✈'	`|		|
+
+**Configuration de la badgeuse (# Swipe card configuration)
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+|`	    swipe_card_logging	`|	Mise en place du scan du badge à l'entrée de l'épicerie	|`	 true	`|	true / false	|
+|`	    swipe_card_logging_anonymous	`|	Permet de garder un historique de chaque passage de badge 	|`	 true	`|	true / false	|
+|`	    display_swipe_cards_settings	`|	Permet au membre de consulter son historique 	|`	 true	`|	true / false	|
+
+**Configuration des créneaux** 
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+||	    # Fly and fixed	
+|`	    fly_and_fixed_allow_fixed_shift_free	`|		|`	 false	`|		|
+
+**Compte epargne temps (# Time log saving)**
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+|`	    time_log_saving_shift_free_min_time_in_advance_days	`|		|`	 null	`|	jours	|
+
+**Mattermost : messageruie instantanée
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+|`	    logging.mattermost.enabled	`|		|`	 false	`|		|
+|`	    logging.mattermost.level	`|		|`	 'critical'	`|		|
+|`	    logging.mattermost.url	`|		|`	http://mattermost.yourcoop.local'	`|		|
+|`	    logging.mattermost.channel	`|		|`	 ~	`|		|
+
+**Swiftmailer (Plugin Symfony d'envoi de mail)**
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+|`	    logging.swiftmailer.enabled	`|		|`	 false	`|	true /false	|
+|`	    logging.swiftmailer.level	`|		|`	 'critical'	`|		|
+|`	    logging.swiftmailer.recipient	`|		|`	 ~	`|		|
+
+**# Divers
+|Paramètre|Détail |Exemple de valeur |Note |
+|---|---|---|---|
+|`	    code_generation_enabled	`|		|`	 true	`|		|
+|`	    display_freeze_account	`|	 pour autoriser les membres à geler eux-même leur compte	|`	 true	`|	true / false	|
+|`	    display_freeze_account_false_message	`|	Message affiché quand le gel du compte n'est pas autorisé	|`	 "Le gel de compte n'est pas autorisé."	`|	texte	|
+
+**Boite à clé (# Key Shop)
+|`	    display_keys_shop	`|Si l'épicerie utilise la boite à clé 	|`	 true	`|	true / false	|			
 
 
 
