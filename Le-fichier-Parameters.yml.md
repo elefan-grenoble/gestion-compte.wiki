@@ -12,6 +12,8 @@ Le comportement de l'application peut varier en fonction des paramètres choisis
 
 texte 
 |Groupe|Paramètre|Description |Valeurs |			
+|--|--|--|--|
 |Database||||
+
 ||database_host|Serveur de bases de données||	
 ||database_port|Port du serveur de bases de données	|	3306	|
