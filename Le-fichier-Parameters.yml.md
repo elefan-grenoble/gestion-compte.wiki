@@ -129,7 +129,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Inscription via Helloasso**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`helloasso_registration_campaign_url`|URL de la campagne d'adhésions HelloAsso|`http://www.helloasso.com/associations/my-local-coop/adhesions/re-adhesion`|		|
+|`helloasso_registration_campaign_url`|URL de la campagne d'adhésions HelloAsso|`http://www.helloasso.com/associations <br>/my-local-coop/adhesions/re-adhesion`|		|
 |`helloasso_campaign_id	`|ID  de la campagne d'adhésions HelloAsso||		|
 |`helloasso_api_key`|Clé de la campagne d'adhésions HelloAsso||		|
 |`helloasso_api_password`|Mot de passe de la campgne d'adhésions HelloAsso||		|
@@ -203,7 +203,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`beneficiary_new_icon`||`'★'`||
 |`beneficiary_flying_icon`||`'✈'`||
 
-**Configuration de la badgeuse (# Swipe card configuration)
+**Configuration de la badgeuse (# Swipe card configuration)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`swipe_card_logging`|	Mise en place du scan du badge à l'entrée de l'épicerie	|` true	`|true / false	|
@@ -246,7 +246,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`display_freeze_account`|pour autoriser les membres à geler eux-même leur compte|` true`|true / false	|
 |`display_freeze_account_false_message`|Message affiché quand le gel du compte n'est pas autorisé|`"Le gel de compte n'est pas autorisé."`|texte|
 
-**Boite à clé (# Key Shop)
+**Boite à clé (# Key Shop)**
 |`display_keys_shop`|Si l'épicerie utilise la boite à clé|`true	`|true / false	|			
 
 
