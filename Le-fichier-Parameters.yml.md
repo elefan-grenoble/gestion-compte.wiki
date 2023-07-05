@@ -12,13 +12,99 @@ Le comportement de l'application peut varier en fonction des paramètres choisis
 
 
 
-|Groupe|Paramètre|Description |Exemple de valeur |Note |
+|Groupe|Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|---|			
-|Database||||
-||`database_host`|Serveur de bases de données|database|	|
-||`database_port`|Port du serveur de bases de données	|	3306	||
-||`database_name`|Nom de la base de données	|	 symfony||
-||` database_user`|Utilisateur de la base de données|	 root	|	|
-||`database_password`|Mot de passe de l'utilisateur| 	 secret	| 	|
-|Database path|||| 				
-||#database_path`| |'%kernel.project_dir%/var/data/data.sqlite'|	A compléter si utilisation de pdo_sqlite	|
+|**Database**||||
+||`database_host`|Serveur de bases de données|`database`|	|
+||`database_port`|Port du serveur de bases de données	|`3306`||
+||`database_name`|Nom de la base de données	|`symfony`||
+||` database_user`|Utilisateur de la base de données|`root`||
+||`database_password`|Mot de passe de l'utilisateur|`secret`||
+|**Database path**|`'%kernel.project_dir%/var/data/data.sqlite'`|A compléter si utilisation de pdo_sqlite 				
+|**Application**
+||`super_admin.username`|ID du super administrateur|`admin`|| 	
+||`super_admin.initial_password`|Mot de passe du super administrateur|`password`||
+|**Email**			
+||`mailer_transport`|protocole est utilisé pour transférer les messages électroniques|`smtp`
+||`mailer_host`|Adresse du serveur d'emails|`mailcatcher`
+||`mailer_port`|Port du serveur d'emails|`1025`
+||`mailer_user`|ID de l'expediteur des emails|`~`
+||`mailer_password`|Mot de passe de l'expéditeur|`~`
+||`mailer_encryption`|Encryption|`null`
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
