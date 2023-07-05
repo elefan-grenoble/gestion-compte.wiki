@@ -129,7 +129,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Inscription via Helloasso**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`helloasso_registration_campaign_url`|'URL de la campagne d'adhésions HelloAsso'|`http://www.helloasso.com/associations /my-local-coop/adhesions/re-adhesion`|		|
+|`helloasso_registration_campaign_url`|URL de la campagne d'adhésions HelloAsso								|`http://www.helloasso.com /associations /my-local-coop/adhesions/re-adhesion`|		|
 |`helloasso_campaign_id	`|ID  de la campagne d'adhésions HelloAsso||		|
 |`helloasso_api_key`|Clé de la campagne d'adhésions HelloAsso||		|
 |`helloasso_api_password`|Mot de passe de la campgne d'adhésions HelloAsso||		|
@@ -162,7 +162,6 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`display_name_shifters`|Affichage du prénom et l'initiale du nom des équipiers dans le planning|`false	`|true / false	|
 |`max_nb_of_past_cycles_to_display`|Nombre maximal de créneaux passés à afficher|`3`|nombre|
 |`use_fly_and_fixed`|Permettre aux utilisateurs de s'inscrire sur des créneaux fixes (i.e. Le même jour de la même semaine du cycle)|`false`||
-
 
 **Evenements (# Events)**
 |Paramètre|Détail |Exemple de valeur |Note |
