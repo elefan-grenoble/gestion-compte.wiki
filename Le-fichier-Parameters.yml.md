@@ -129,7 +129,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Inscription via Helloasso**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`helloasso_registration_campaign_url`|URL de la campagne d'adhésions HelloAsso|`http://www.helloasso.com/associations <br>/my-local-coop/adhesions/re-adhesion`|		|
+|`helloasso_registration_campaign_url`|'URL de la campagne d'adhésions HelloAsso'|`http://www.helloasso.com/associations /my-local-coop/adhesions/re-adhesion`|		|
 |`helloasso_campaign_id	`|ID  de la campagne d'adhésions HelloAsso||		|
 |`helloasso_api_key`|Clé de la campagne d'adhésions HelloAsso||		|
 |`helloasso_api_password`|Mot de passe de la campgne d'adhésions HelloAsso||		|
