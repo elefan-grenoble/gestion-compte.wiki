@@ -139,11 +139,11 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`due_duration_by_cycle	`|Le nombre d'heures de bénévolat nécessaires par cycle	|`180	`|	en minutes	|
-|`min_shift_duration	`|Durée minimale d'un créneau à réaliser dans un cycle 	|`90	`|	en minutes	|
+|`min_shift_duration	`|Durée minimale d'un créneau à réaliser dans un cycle	 	|`90	`|	en minutes	|
 |`cycle_duration	`|Durée d'un cycle 	|`'28 days'	`|	en jours	|
-|`cycle_type	`|	Type de cycle 	|`'abcd'	`|'abcd' / null |
+|`cycle_type   		`|	Type de cycle 	|`'abcd'	`|'abcd' / null |
 
-**Membres **
+**Membres**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`maximum_nb_of_beneficiaries_in_membership	`|Nombre maximal de bénéficiaires par membre	|`2	`|nombre	|
@@ -162,8 +162,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`display_name_shifters	`|Affichage du prénom et l'initiale du nom des équipiers dans le planning	|`	 false	`|	true / false	|
 |`max_nb_of_past_cycles_to_display	`|	Nombre maximal de créneaux passés à afficher 	|`	3	`|	nombre	|
 |`use_fly_and_fixed	`|	Permettre aux utilisateurs de s'inscrire sur des créneaux fixes (i.e.   Le m^me jour de la même semaine du cycle)	|`	 false	`|		|
-|`use_card_reader_to_validate_shifts	`|	l'épicerie valide les créneaux effectuées par le membre (via la badgeuse ou l'administrateur) 	|`	 false	`|	true / false	|
-|`use_time_log_saving	`|	La possibilité de mettre du "temps" de côté (épargne).	|`	 false	`|	true / false	|
+
 
 **Evenements (# Events)**
 |Paramètre|Détail |Exemple de valeur |Note |
@@ -207,9 +206,10 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Configuration de la badgeuse (# Swipe card configuration)
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`	    swipe_card_logging	`|	Mise en place du scan du badge à l'entrée de l'épicerie	|`	 true	`|	true / false	|
-|`	    swipe_card_logging_anonymous	`|	Permet de garder un historique de chaque passage de badge 	|`	 true	`|	true / false	|
-|`	    display_swipe_cards_settings	`|	Permet au membre de consulter son historique 	|`	 true	`|	true / false	|
+|`swipe_card_logging	`|	Mise en place du scan du badge à l'entrée de l'épicerie	|`	 true	`|	true / false	|
+|`swipe_card_logging_anonymous	`|	Permet de garder un historique de chaque passage de badge 	|`	 true	`|	true / false	|
+|`display_swipe_cards_settings	`|	Permet au membre de consulter son historique 	|`	 true	`|	true / false	|
+|`use_card_reader_to_validate_shifts	`|l'épicerie valide les créneaux effectuées par le membre (via la badgeuse ou l'administrateur). Les créneaux sont-ils validés par une badgeuse (ou similaire) ? Si true, un créneau est considéré comme validé si il a bien été effectué 	|`	 false	`|	true / false	|
 
 **Configuration des créneaux** 
 |Paramètre|Détail |Exemple de valeur |Note |
@@ -220,29 +220,32 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Compte epargne temps (# Time log saving)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`	    time_log_saving_shift_free_min_time_in_advance_days	`|		|`	 null	`|	jours	|
+|`use_time_log_saving	`|	La possibilité de mettre du "temps" de côté (épargne). Voir l'issue [#684](https://github.com/elefan-grenoble/gestion-compte/issues/684)	|`	 false	`|	true / false	|
 
-**Mattermost : messageruie instantanée
+|`time_log_saving_shift_free_min_time_in_advance_days	`|		|`	 null	`|	jours	|
+
+
+**Mattermost : messagerie instantanée**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`	    logging.mattermost.enabled	`|		|`	 false	`|		|
-|`	    logging.mattermost.level	`|		|`	 'critical'	`|		|
-|`	    logging.mattermost.url	`|		|`	http://mattermost.yourcoop.local'	`|		|
-|`	    logging.mattermost.channel	`|		|`	 ~	`|		|
+|`logging.mattermost.enabled	`|		|`false	`|		|
+|`logging.mattermost.level	`|		|`'critical'	`|		|
+|`logging.mattermost.url	`|		|`'http://mattermost.yourcoop.local'	`|		|
+|`logging.mattermost.channel	`|		|`	 ~	`|		|
 
 **Swiftmailer (Plugin Symfony d'envoi de mail)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`	    logging.swiftmailer.enabled	`|		|`	 false	`|	true /false	|
-|`	    logging.swiftmailer.level	`|		|`	 'critical'	`|		|
-|`	    logging.swiftmailer.recipient	`|		|`	 ~	`|		|
+|`logging.swiftmailer.enabled	`|		|`	 false	`|	true /false	|
+|`logging.swiftmailer.level	`|		|`	 'critical'	`|		|
+|`logging.swiftmailer.recipient	`|		|`	 ~	`|		|
 
-**# Divers
+**# Divers**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`	    code_generation_enabled	`|		|`	 true	`|		|
-|`	    display_freeze_account	`|	 pour autoriser les membres à geler eux-même leur compte	|`	 true	`|	true / false	|
-|`	    display_freeze_account_false_message	`|	Message affiché quand le gel du compte n'est pas autorisé	|`	 "Le gel de compte n'est pas autorisé."	`|	texte	|
+|`code_generation_enabled	`|		|`	 true	`|		|
+|`display_freeze_account	`|	 pour autoriser les membres à geler eux-même leur compte	|`	 true	`|	true / false	|
+|`display_freeze_account_false_message	`|	Message affiché quand le gel du compte n'est pas autorisé	|`	 "Le gel de compte n'est pas autorisé."	`|	texte	|
 
 **Boite à clé (# Key Shop)
 |`	    display_keys_shop	`|Si l'épicerie utilise la boite à clé 	|`	 true	`|	true / false	|			
