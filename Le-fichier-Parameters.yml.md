@@ -14,5 +14,8 @@ Le comportement de l'application peut varier en fonction des paramètres choisis
 |Groupe|Paramètre|Description |Valeurs |			
 |--|--|--|--|
 |Database||||	
-||database_host|Serveur de bases de données||	
-||database_port|Port du serveur de bases de données	|	3306	|
+||`database_host`|Serveur de bases de données||	
+||`database_port`|Port du serveur de bases de données	|	3306	|
+||`database_name`|Nom de la base de données	|	 symfony|
+||` database_user`|Utilisateur de la base de données|	 root	|	
+||`database_password`|Mot de passe de l'utilisateur| 	 secret	| 	
