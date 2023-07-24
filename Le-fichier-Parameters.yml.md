@@ -138,10 +138,10 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`reserve_new_shift_to_prior_shifter`|Pour pré-réserver le nouveau créneau au membre l'ayant fait précédement (la durée de pré-réservation est spécifiée dans l'instruction app:shift:free $(date -d "+24 days" +\%Y-\%m-\%d de la CRONTAB)|`true	`|true / false	|
 |`forbid_shift_overlap_time`||`30`|en minutes	|
 |`max_time_at_end_of_shift`||`0`|	en minutes	|
-|`forbid_own_shift_book_admin`|Restreindre ce que l'admin peut faire sur ses propres crnéeaux	|`false	`|true / false	|
-|`forbid_own_shift_free_admin`|Restreindre ce que l'admin peut faire sur ses propres crnéeaux	|`false	`|true / false	|
-|`forbid_own_shift_validate_admin`|Restreindre ce que l'admin peut faire sur ses propres crnéeaux|`false`|true / false	|
-|`forbid_own_timelog_new_admin`|Restreindre ce que l'admin peut faire sur ses propres crnéeaux	|` false`|true / false	|
+|`forbid_own_shift_book_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux	|`false	`|true / false	|
+|`forbid_own_shift_free_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux	|`false	`|true / false	|
+|`forbid_own_shift_validate_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux|`false`|true / false	|
+|`forbid_own_timelog_new_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux	|` false`|true / false	|
 |`display_name_shifters`|Affichage du prénom et l'initiale du nom des équipiers dans le planning|`false	`|true / false	|
 |`max_nb_of_past_cycles_to_display`|Nombre maximal de créneaux passés à afficher|`3`|nombre|
 |`use_fly_and_fixed`|Permettre aux utilisateurs de s'inscrire sur des créneaux fixes (i.e. Le même jour de la même semaine du cycle)|`false`||
