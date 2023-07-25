@@ -125,7 +125,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 **Créneaux (# Shifting configuration)**
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
-|`due_duration_by_cycle	`|Le nombre d'heures de bénévolat nécessaires par cycle	|`180`|	en minutes	|
+|`due_duration_by_cycle	`|Le nombre d'heures de bénévolat nécessaires par cycle	|`180` (3h)|	en minutes	|
 |`min_shift_duration	`|Durée minimale d'un créneau à réaliser dans un cycle|`90`|en minutes	|
 |`cycle_duration	`|Durée d'un cycle 	|`'28 days'`|en jours	|
 |`cycle_type   		`|Type de cycle 	|`'abcd'`|'abcd' / null |
