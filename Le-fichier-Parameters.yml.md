@@ -6,7 +6,7 @@ Note : il existe le fichier [app/config/parameters.yml.dist](https://github.com/
 Le comportement de l'application peut varier en fonction des paramètres choisis par l'épicerie.
 
 Après avoir modifié le fichier parameters.yml, n'oubliez pas de mettre à jour le cache par la commande : 
-<br>
+
 <code>php bin/console cache:clear --env=prod</code>
 		
 **Database**
