@@ -1,6 +1,4 @@
 
-# Symfony  console Commands
-
 Auteur: Sylvain Martin
 Date: 31-jul-2022
 
@@ -47,7 +45,7 @@ The users are manage by [FOSUserBundle](https://github.com/FriendsOfSymfony/FOSU
 the most useful Symfony console commands in dev mod are:
 
 ```shell
-# Activate an unser manualy (with out needed a confirmation email) 
+# Activate a user manually (with out needed a confirmation email) 
 php bin/console fos:user:activate $username
 
 # change a user password
