@@ -4,6 +4,9 @@ L'application Gestion des Comptes utilise, pour fonctionner, un fichier app/conf
 Note : il existe le fichier [app/config/parameters.yml.dist](https://github.com/elefan-grenoble/gestion-compte/blob/master/app/config/parameters.yml.dist) qui sert de template / modèle.
 
 Le comportement de l'application peut varier en fonction des paramètres choisis par l'épicerie.
+
+Après avoir modifié le fichier parameters.yml, n'oubliez pas de mettre à jour le cache par la commande : 
+<code>php bin/console cache:clear --env=prod</code>
 		
 **Database**
 |Paramètre|Détail |Exemple de valeur |Note |
