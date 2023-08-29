@@ -160,6 +160,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |---|---|---|---|
 |`profile_display_task_list`|pour cacher le bouton "Tâches en cours" du profil des membres.|`true`|true / false	|
 |`profile_display_time_log`|pour permettre d afficher (ou pas) le compteur de temps dans le profil des membres et permettre à chaque membre de consulter sa propre log|`true`|true / false|
+|`profile_display_shift_free_log`|pour permettre d afficher (ou pas) l'historique des créneaux annulés par le membre|`true`|true / false|
 
 **Configuration d'un utilisateur (# User configuration)**
 |Paramètre|Détail |Exemple de valeur |Note |
