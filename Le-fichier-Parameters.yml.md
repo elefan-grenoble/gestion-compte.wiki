@@ -120,7 +120,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`registration_duration`|Durée de l'adhésion 	|`'1 year'`|	année	|
-|`registration_every_civil_year`|L'adhésion doit-elle être renouvellé à chaque nouvelle année civile ?	|`false`|	true / false	|
+|`registration_every_civil_year`|L'adhésion doit-elle être renouvelée à chaque nouvelle année civile ?	|`false`|	true / false	|
 
 **Créneaux (# Shifting configuration)**
 |Paramètre|Détail |Exemple de valeur |Note |
