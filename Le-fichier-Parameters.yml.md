@@ -195,7 +195,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |---|---|---|---|
 |`swipe_card_logging`|	Mise en place du scan du badge à l'entrée de l'épicerie	|` true	`|true / false	|
 |`swipe_card_logging_anonymous`|Permet de garder un historique de chaque passage de badge |` true`|true / false	|
-|`display_swipe_cards_settings`|Permet au membre de consulter son historique|` true`|true / false	|
+|`display_swipe_cards_settings`|Permet au membre d'afficher son badge|` true`|true / false	|
 |`use_card_reader_to_validate_shifts`|l'épicerie valide les créneaux effectuées par le membre (via la badgeuse ou l'administrateur). Les créneaux sont-ils validés par une badgeuse (ou similaire) ? Si true, un créneau est considéré comme validé si il a bien été effectué |`false`|true / false|
 
 **Configuration des créneaux** 
