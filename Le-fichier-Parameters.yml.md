@@ -134,7 +134,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |Paramètre|Détail |Exemple de valeur |Note |
 |---|---|---|---|
 |`maximum_nb_of_beneficiaries_in_membership`|Nombre maximal de bénéficiaires par membre	|`2`|nombre	|
-|`new_users_start_as_beginner`|Pour s'inscrire seul à un créneau, les nouveaux membres doivent avoir fait au moins un créneau (I;e. être inscrit par un admin)	|`true	`|true / false	|
+|`new_users_start_as_beginner`|Si `true` : les nouveaux membres doivent être inscrits par un administrateur à leur premier créneau|`true	`|true / false	|
 |`allow_extra_shifts`|Permettre de faire des créneaux supplémentaires dans un cycle|` true`|true / false	|
 |`max_time_in_advance_to_book_extra_shifts`|Nombre de jours max pour réserver un créneau supplémentaire	|` '3 days'`|en jours	|
 |`display_gauge	`|Affichage de la jaude sur la page d'accueil|`true`|true / false	|
