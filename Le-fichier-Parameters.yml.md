@@ -138,7 +138,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`allow_extra_shifts`|Permettre de faire des créneaux supplémentaires dans un cycle|` true`|true / false	|
 |`max_time_in_advance_to_book_extra_shifts`|Nombre de jours max pour réserver un créneau supplémentaire	|` '3 days'`|en jours	|
 |`display_gauge	`|Affichage de la jaude sur la page d'accueil|`true`|true / false	|
-|`time_after_which_members_are_late_with_shifts	`|Retard maximal accepté au-delà duquel l'accès à l'épicerie n'est plus autorisée|`-9`|	en heure|
+|`time_after_which_members_are_late_with_shifts	`|Retard maximal accepté au-delà duquel l'accès à l'épicerie n'est plus autorisée|`-9`|	en heures|
 |`reserve_new_shift_to_prior_shifter`|Pour pré-réserver le nouveau créneau au membre l'ayant fait précédement (la durée de pré-réservation est spécifiée dans l'instruction app:shift:free $(date -d "+24 days" +\%Y-\%m-\%d de la CRONTAB)|`true	`|true / false	|
 |`forbid_shift_overlap_time`||`30`|en minutes	|
 |`max_time_at_end_of_shift`||`0`|	en minutes	|
