@@ -151,7 +151,7 @@ In this case a admin account has to be created later (wen the server is up and r
 
 If one want to import an existing database (from an export named `backup.sql`):
 ```shell
-maraidb -uroot -psecret_password -e 'CREATE DATABASE IF NOT EXISTS symfony;'
+mariadb -uroot -psecret_password -e 'CREATE DATABASE IF NOT EXISTS symfony;'
 mariadb -uroot -psecret_password symfony < backup.sql
 ```
 
