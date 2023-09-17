@@ -13,3 +13,7 @@ Il permet certaines fonctionnalités en plus :
 ** l'email de bienvenu
 ** [[Modifier la page d'accueil]]
 * Créé des modèles d'email.
+
+Page d'administration
+
+![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/374be9e4-8191-4e4e-8517-38bfa2aaa3b6)
