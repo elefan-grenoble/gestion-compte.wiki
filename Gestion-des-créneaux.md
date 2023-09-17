@@ -7,3 +7,5 @@ Depuis la page de gestion des créneaux il est possible de :
 * Envoyer un mail aux personnes inscrites sur le créneau
 
 L'outil de filtre permet aussi de consulter les semaines précédentes du planning.
+
+![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/979196c4-0e18-4b0c-bb32-e555b9d84f75)
