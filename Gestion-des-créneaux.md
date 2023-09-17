@@ -1,4 +1,4 @@
-Un membre qui a ce rôle peut gérer les créneaux et créer [[un créneau ponctuel|https://github.com/elefan-grenoble/gestion-compte/wiki/Organisation-des-cr%C3%A9neaux#les-cr%C3%A9neaux-ponctuels]]
+Un membre qui a ce rôle peut gérer les créneaux et créer [[un créneau ponctuel|https://github.com/elefan-grenoble/gestion-compte/wiki/Organisation-des-cr%C3%A9neaux#les-cr%C3%A9neaux-ponctuels]]. Il peut aussi gérer la [[semaine type|https://github.com/elefan-grenoble/gestion-compte/wiki/Gestion-de-la-semaine-type]].
 
 Depuis la page de gestion des créneaux il est possible de :
 * consulter les personnes inscrites
