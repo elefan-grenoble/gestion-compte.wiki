@@ -21,7 +21,7 @@ Les informations à saisir sur une fiche de membres.
 == [[Les bénéficiaires]] ==
 La gestion des personnes qui ne sont pas membre de l'organisation, mais associées à un autre membre.
 
-== [[Compteur temps]] ==
+== [[Compteur temps]] et [[Compteur épargne]] ==
 Les créneaux effectués et l'état de son bénévolat.
 
 == [[Les badges]] ==
