@@ -8,12 +8,12 @@ Il permet certaines fonctionnalités en plus :
 * Voir les événements passés et les procurations, mais pas créer d'événement
 * Générer un widget
 * Configurer les contenus dynamiques
-** le message qui s'affiche lorsque les membres présentent leur badge
-** l'email de rappel d'un créneau
-** l'email de bienvenu
-** [[Modifier la page d'accueil]]
+  * le message qui s'affiche lorsque les membres présentent leur badge
+  * l'email de rappel d'un créneau
+  * l'email de bienvenu
+  * [[Modifier la page d'accueil]]
 * Créé des modèles d'email.
 
 Page d'administration
 
-![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/374be9e4-8191-4e4e-8517-38bfa2aaa3b6)
+![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/08f0871d-3ca4-4d29-8381-f24c7c07d709)
