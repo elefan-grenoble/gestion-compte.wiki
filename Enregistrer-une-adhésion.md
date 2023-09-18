@@ -1,0 +1,37 @@
+Parcours utilisateur lors de l'adhésion d'un nouveau membre
+
+## Etape 1 : nouvelle adhésion
+
+### Via "Nouvelle adhésion"
+
+Il faut que le paramètre `registration_manual_enabled` soit égale à `true`.
+
+|Action|Image|
+|---|---|
+|Aller dans Adminstration > Adhésion > Nouvelle adhésion réunion d'info|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/80825520-15be-4b63-be81-d50f8df8dec5)|
+|à compléter||
+
+### Via "Nouvelle adhésion réunion d'info"
+
+|Action|Image|
+|---|---|
+|Aller dans Adminstration > Adhésion > Nouvelle adhésion réunion d'info|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/c9f44a34-5742-4a2c-9ddd-45645e7c605f)|
+|Il faut ensuite renseigner l'e-mail du membre (en haut), puis indiquer si c'est une nouvelle adhésion, ou si l'on souhaite ajouter le bénéficiaire à un compte membre existant (dans le cas de `maximum_nb_of_beneficiaries_in_membership > 1`)|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/3cc31137-ad0c-41ae-a936-3151bf939abb)|
+|Un `AnonymousBeneficiary` est créé||
+
+## Etape 2 : le nouveau membre valide sa pré-adhésion
+
+|Action|Image|
+|---|---|
+|Le nouveau membre apparaît dans la liste des adhésions en attente|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/212900e5-f84e-41df-990c-94de92ab5e2b)|
+|Le nouveau membre reçoit un e-mail (`onAnonymousBeneficiaryCreated` --> `tu te présentes ?`) avec un lien pour finaliser son inscription||
+|Cet e-mail contient un lien vers un formulaire pour remplir ||
+
+Il est possible de ré-envoyer un e-mail au nouveau membre, en cliquant sur le bouton "Relancer" (`onAnonymousBeneficiaryRecall` --> `souhaites-tu te présenter ?`)
+
+## Etape 3 : finalisation de l'inscription
+
+E-mail `sendConfirmationEmailMessage` avec un lien pour définir son mot de passe.
+
+à compléter
+
