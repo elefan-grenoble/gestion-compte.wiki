@@ -9,7 +9,9 @@ Il faut que le paramètre `registration_manual_enabled` soit égale à `true`.
 |Action|Image|
 |---|---|
 |Aller dans Adminstration > Adhésion > Nouvelle adhésion réunion d'info|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/80825520-15be-4b63-be81-d50f8df8dec5)|
-|Il faut ensuite remplir les détails du membre et de son adhésion. Le numéro d'adhérent est un champ libre ici :warning:|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/aa1698fb-2ec0-4032-b57e-1ad2bff82f57)|
+|Il faut ensuite remplir les détails du membre et de son adhésion. Le numéro d'adhérent est un champ libre ici :warning: (mais il y a une vérification pour éviter les doublons)|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/aa1698fb-2ec0-4032-b57e-1ad2bff82f57)|
+
+On peut aller ensuite directement à l'Etape 3.
 
 ### Via "Nouvelle adhésion réunion d'info"
 
