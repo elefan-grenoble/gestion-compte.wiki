@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Etape 1 : nouvelle adhésion](#etape-1--nouvelle-adh%C3%A9sion)
+  - [Via "Nouvelle adhésion"](#via-nouvelle-adh%C3%A9sion)
+  - [Via "Nouvelle adhésion réunion d'info"](#via-nouvelle-adh%C3%A9sion-r%C3%A9union-dinfo)
+- [Etape 2 : le nouveau membre valide sa pré-adhésion](#etape-2--le-nouveau-membre-valide-sa-pr%C3%A9-adh%C3%A9sion)
+- [Etape 3 : finalisation de l'inscription](#etape-3--finalisation-de-linscription)
+- [Etape 4 : adhésion via HelloAsso](#etape-4--adh%C3%A9sion-via-helloasso)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Parcours utilisateur lors de l'adhésion d'un nouveau membre
 
 ## Etape 1 : nouvelle adhésion
