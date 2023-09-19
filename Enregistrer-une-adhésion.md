@@ -38,3 +38,6 @@ E-mail `sendConfirmationEmailMessage` avec un lien pour définir son mot de pass
 
 à compléter
 
+## Etape 4 : adhésion via HelloAsso
+
+à compléter
