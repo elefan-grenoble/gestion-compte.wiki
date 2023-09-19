@@ -26,10 +26,11 @@ On peut aller ensuite directement à l'Etape 3.
 |Action|Image|
 |---|---|
 |Le nouveau membre apparaît dans la liste des adhésions en attente|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/212900e5-f84e-41df-990c-94de92ab5e2b)|
-|Le nouveau membre reçoit un e-mail (`onAnonymousBeneficiaryCreated` --> `tu te présentes ?`) avec un lien pour finaliser son inscription||
-|Cet e-mail contient un lien vers un formulaire pour remplir ||
+|Le nouveau membre reçoit un e-mail (`onAnonymousBeneficiaryCreated`) avec un lien pour finaliser son inscription|Objet de l'e-mail : Bienvenue à My Local Coop, tu te présentes ?|
+|Il est possible de renvoyer un e-mail au nouveau membre, en cliquant sur le bouton "Relancer" (`onAnonymousBeneficiaryRecall`)|Object de l'e-mail : Bienvenue à My Local Coop, souhaites-tu te présenter ?|
+|Cet e-mail contient un lien vers un formulaire pour remplir ses coordonnées||
 
-Il est possible de ré-envoyer un e-mail au nouveau membre, en cliquant sur le bouton "Relancer" (`onAnonymousBeneficiaryRecall` --> `souhaites-tu te présenter ?`)
+
 
 ## Etape 3 : finalisation de l'inscription
 
