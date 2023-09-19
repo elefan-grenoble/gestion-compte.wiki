@@ -52,4 +52,9 @@ E-mail `sendConfirmationEmailMessage` avec un lien pour définir son mot de pass
 
 ## Etape 4 : adhésion via HelloAsso
 
-à compléter
+|Action|Image|
+|---|---|
+|En se connectant sur son compte, le membre qui n'a pas encore adhéré voit un message apparaître|![Screenshot from 2023-09-19 19-13-10](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/52802a07-0f10-4b8e-ac56-2ce4db60681b)<br />![Screenshot from 2023-09-19 19-13-35](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/c5e8939d-61f3-4d3b-93c0-56babdd8ae60)|
+|En cliquant sur le lien, il arrive sur une page avec quelques détails|![Screenshot from 2023-09-19 19-15-20](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/e25a81e9-64db-4cd7-82cc-da3749bb4b1c)|
+|Le membre adhère via HelloAsso||
+|L'adhésion est prise en compte par l'espace membre dans les X minutes||
