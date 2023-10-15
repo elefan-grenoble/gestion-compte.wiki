@@ -1,3 +1,9 @@
+<i>à mettre à jour (dernière mise à jour : 2023)</i>
+
+Ce wiki décrit les principales fonctionnalités de "l'espace membre" pour les administrateurs.
+
+Pour un support de formation, des procédures pour bénévoles voir par exemple celles de [https://drive.google.com/drive/folders/1YmYZLrChTG57Zg0KnW6QBDdkXGLJSMEc?usp=sharing: Breizhicoop]
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
@@ -27,12 +33,6 @@
   - [[[Super Admin]]](#super-admin)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-<i>à mettre à jour (dernière mise à jour : 2023)</i>
-
-Ce wiki décrit les principales fonctionnalités de "l'espace membre" pour les administrateurs.
-
-Pour un support de formation, des procédures pour bénévoles voir par exemple celles de [https://drive.google.com/drive/folders/1YmYZLrChTG57Zg0KnW6QBDdkXGLJSMEc?usp=sharing: Breizhicoop]
 
 ## Installation
 

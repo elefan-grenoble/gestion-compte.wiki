@@ -1,3 +1,11 @@
+L'application Gestion des Comptes utilise, pour fonctionner, un fichier `app/config/parameters.yml`, qui liste beaucoup de paramètres.
+
+> Note : il existe le fichier [app/config/parameters.yml.dist](https://github.com/elefan-grenoble/gestion-compte/blob/master/app/config/parameters.yml.dist) qui sert de template / modèle.
+
+Le comportement de l'application varie en fonction des paramètres choisis par l'épicerie.
+
+> Note : après avoir modifié le fichier parameters.yml, n'oubliez pas de mettre à jour le cache par la commande : <code>php bin/console cache:clear --env=prod</code>
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
@@ -33,14 +41,6 @@
   - [Swiftmailer (Plugin Symfony d'envoi de mail)](#swiftmailer-plugin-symfony-denvoi-de-mail)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-L'application Gestion des Comptes utilise, pour fonctionner, un fichier `app/config/parameters.yml`, qui liste beaucoup de paramètres.
-
-> Note : il existe le fichier [app/config/parameters.yml.dist](https://github.com/elefan-grenoble/gestion-compte/blob/master/app/config/parameters.yml.dist) qui sert de template / modèle.
-
-Le comportement de l'application varie en fonction des paramètres choisis par l'épicerie.
-
-> Note : après avoir modifié le fichier parameters.yml, n'oubliez pas de mettre à jour le cache par la commande : <code>php bin/console cache:clear --env=prod</code>
 
 ## Database
 
