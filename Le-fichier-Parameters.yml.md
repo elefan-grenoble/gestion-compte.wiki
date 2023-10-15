@@ -1,3 +1,39 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Database](#database)
+- [Application](#application)
+- [Email](#email)
+  - [Credentials](#credentials)
+  - [Transactionnel](#transactionnel)
+  - [Nom de domaine](#nom-de-domaine)
+  - [Noms et adresses des différents fonctions émettrices de messages](#noms-et-adresses-des-diff%C3%A9rents-fonctions-%C3%A9mettrices-de-messages)
+  - [Emails utilisables dans des formulaires](#emails-utilisables-dans-des-formulaires)
+- [Clé de sécurité](#cl%C3%A9-de-s%C3%A9curit%C3%A9)
+- [Routage](#routage)
+- [Marque](#marque)
+- [Contrôle de l'adresse IP](#contr%C3%B4le-de-ladresse-ip)
+- [Adhésion](#adh%C3%A9sion)
+- [Créneaux](#cr%C3%A9neaux)
+  - [Créneaux fixes](#cr%C3%A9neaux-fixes)
+  - [Badgeuse (validation des créneaux)](#badgeuse-validation-des-cr%C3%A9neaux)
+  - [Compte épargne temps](#compte-%C3%A9pargne-temps)
+- [Utilisateurs](#utilisateurs)
+- [Gestion des utilisateurs](#gestion-des-utilisateurs)
+- [Configuration d'un utilisateur](#configuration-dun-utilisateur)
+  - [Configuration d'un membre](#configuration-dun-membre)
+  - [Configuration d'un bénéficiaire](#configuration-dun-b%C3%A9n%C3%A9ficiaire)
+  - [Administration](#administration)
+- [Evénements](#ev%C3%A9nements)
+- [Horaires d'ouverture](#horaires-douverture)
+- [Boite à clé](#boite-%C3%A0-cl%C3%A9)
+- [Liens avec les autres applications](#liens-avec-les-autres-applications)
+  - [Adhésion via Helloasso](#adh%C3%A9sion-via-helloasso)
+  - [Mattermost (messagerie instantanée)](#mattermost-messagerie-instantan%C3%A9e)
+  - [Swiftmailer (Plugin Symfony d'envoi de mail)](#swiftmailer-plugin-symfony-denvoi-de-mail)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 L'application Gestion des Comptes utilise, pour fonctionner, un fichier `app/config/parameters.yml`, qui liste beaucoup de paramètres.
 
 > Note : il existe le fichier [app/config/parameters.yml.dist](https://github.com/elefan-grenoble/gestion-compte/blob/master/app/config/parameters.yml.dist) qui sert de template / modèle.

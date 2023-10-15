@@ -1,3 +1,33 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Installation](#installation)
+  - [README.md](#readmemd)
+  - [Configuration](#configuration)
+- [Fonctionnement général](#fonctionnement-g%C3%A9n%C3%A9ral)
+  - [[[Organisation de la base de donnée]]](#organisation-de-la-base-de-donn%C3%A9e)
+  - [[[Organisation des créneaux]]](#organisation-des-cr%C3%A9neaux)
+- [Répertoire pour les membres](#r%C3%A9pertoire-pour-les-membres)
+  - [[[Son profil]]](#son-profil)
+  - [[[Les bénéficiaires]]](#les-b%C3%A9n%C3%A9ficiaires)
+  - [[[Compteur temps]]](#compteur-temps)
+  - [[[Compteur épargne]]](#compteur-%C3%A9pargne)
+  - [[[Les badges]]](#les-badges)
+  - [[[Le boitier à clefs]]](#le-boitier-%C3%A0-clefs)
+  - [[[Les commissions]]](#les-commissions)
+  - [[[Les tâches]]](#les-t%C3%A2ches)
+  - [[[Les événements]]](#les-%C3%A9v%C3%A9nements)
+  - [[[Les liens rapides]]](#les-liens-rapides)
+- [Fonctionnalités par rôle](#fonctionnalit%C3%A9s-par-r%C3%B4le)
+  - [[[Gestion des utilisateurs]]](#gestion-des-utilisateurs)
+  - [[[Gestion des créneaux]] et [[Gestion de la semaine type]]](#gestion-des-cr%C3%A9neaux-et-gestion-de-la-semaine-type)
+  - [[[Gestion des procédures (nouveautés)]]](#gestion-des-proc%C3%A9dures-nouveaut%C3%A9s)
+  - [[[Gestion finance]]](#gestion-finance)
+  - [[[Administrateur]]](#administrateur)
+  - [[[Super Admin]]](#super-admin)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <i>à mettre à jour (dernière mise à jour : 2023)</i>
 
 Ce wiki décrit les principales fonctionnalités de "l'espace membre" pour les administrateurs.
