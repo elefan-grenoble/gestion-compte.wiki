@@ -308,9 +308,9 @@ The Routing component maps an HTTP request to a set of configuration variables.
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`display_opening_hour_open_closed_header`||`true`||
-|`opening_hour_open_closed_header_open_message`||`Ouvert`||
-|`opening_hour_open_closed_header_closed_message`||`Fermé`||
+|`display_opening_hour_open_closed_header`|Pour afficher l'entête qui indique si le magasin est ouvert|`true`||
+|`opening_hour_open_closed_header_open_message`|Le texte à afficher si le magasin est ouvert|`Ouvert`||
+|`opening_hour_open_closed_header_closed_message`|Le texte à afficher si le magasin est fermé|`Fermé`||
 
 ## Boite à clé
 
