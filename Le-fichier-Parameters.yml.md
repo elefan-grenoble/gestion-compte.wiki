@@ -293,7 +293,8 @@ The Routing component maps an HTTP request to a set of configuration variables.
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`admin_member_display_shift_free_log`||`true`||
+|`admin_member_display_shift_free_log`|Le membre peut déjà voir l'historique de ses créneaux annulés dans son profil.
+Si `true`, on rajoute ce tableau coté admin.|`true`|true / false|
 
 ## Evénements
 
