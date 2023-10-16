@@ -204,6 +204,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`forbid_own_timelog_new_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux|`false`|true / false|
 |`display_name_shifters`|Affichage du prénom et l'initiale du nom des équipiers dans le planning|`false`|true / false|
 |`max_nb_of_past_cycles_to_display`|Nombre maximal de créneaux passés à afficher|`3`|nombre|
+|`time_log_saving_shift_free_allow_only_if_enough_saving`|Si `false`, alors le membre peut annuler un créneau dont la durée dépasserait son compteur épargne.|`false`|true / false|
 
 ### Créneaux fixes
 
