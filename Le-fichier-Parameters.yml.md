@@ -9,18 +9,19 @@ Le comportement de l'application varie en fonction des paramètres choisis par l
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Database](#database)
+- [Base de données](#base-de-donn%C3%A9es)
 - [Application](#application)
+  - [Clé de sécurité](#cl%C3%A9-de-s%C3%A9curit%C3%A9)
+  - [Utilisateur SUPER_ADMIN](#utilisateur-super_admin)
 - [Email](#email)
   - [Credentials](#credentials)
   - [Transactionnel](#transactionnel)
   - [Nom de domaine](#nom-de-domaine)
   - [Noms et adresses des différents fonctions émettrices de messages](#noms-et-adresses-des-diff%C3%A9rents-fonctions-%C3%A9mettrices-de-messages)
   - [Emails utilisables dans des formulaires](#emails-utilisables-dans-des-formulaires)
-- [Clé de sécurité](#cl%C3%A9-de-s%C3%A9curit%C3%A9)
 - [Routage](#routage)
-- [Marque](#marque)
 - [Contrôle de l'adresse IP](#contr%C3%B4le-de-ladresse-ip)
+- [Marque](#marque)
 - [Adhésion](#adh%C3%A9sion)
 - [Créneaux](#cr%C3%A9neaux)
   - [Créneaux fixes](#cr%C3%A9neaux-fixes)
@@ -42,7 +43,7 @@ Le comportement de l'application varie en fonction des paramètres choisis par l
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Database
+## Base de données
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
@@ -54,6 +55,16 @@ Le comportement de l'application varie en fonction des paramètres choisis par l
 |**Database path**|A ajouter si utilisation de pdo_sqlite|`'%kernel.project_dir%/var/data/data.sqlite'`||
 
 ## Application
+
+### Clé de sécurité
+
+> A secret key that's used to generate certain security-related tokens
+
+|Paramètre|Détail|Exemple de valeur|Note|
+|---|---|---|---|
+|`secret`|????????|`ThisTokenIsNotSoSecretChangeIt`||
+
+### Utilisateur SUPER_ADMIN
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
@@ -95,7 +106,7 @@ Le comportement de l'application varie en fonction des paramètres choisis par l
 > Several email addresses, to be used as an associative array
 
 |Paramètre|Détail|Exemple de valeur|Note|
-|---|---|---|---| 
+|---|---|---|---|
 |`emails.contact`|email de contact|||
 |`from_name`||`'Contact Localcoop'`||
 |`address`||`contact@yourcoop.local`||
@@ -130,14 +141,6 @@ Le comportement de l'application varie en fonction des paramètres choisis par l
 |`"%emails.noreply%"`||||
 |`shift_mailer_user`|?????|`~`||
 
-## Clé de sécurité
-
-> A secret key that's used to generate certain security-related tokens
-
-|Paramètre|Détail|Exemple de valeur|Note|
-|---|---|---|---|
-|`secret`|????????|`ThisTokenIsNotSoSecretChangeIt`||
-
 ## Routage
 
 > router https://symfony.com/doc/3.4/console/request_context.html
@@ -148,6 +151,15 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`router.request_context.host`|URL de l'application Gestion-Compte|`membres.yourcoop.local`||
 |`router.request_context.scheme`|Format d'adressage|`https / http`|https / http|
 |`router.request_context.base_url`|?|``||
+
+## Contrôle de l'adresse IP
+
+> Whether to enable IP check of the spot
+
+|Paramètre|Détail|Exemple de valeur|Note|
+|---|---|---|---|
+|`enable_place_local_ip_address_check`||`true / false`||
+|`place_local_ip_address`|permet de restreindre l'accès à certaines pages (inscription d'un adhérent par exemple) en fonction de l'IP du client.|`'127.0.0.1,192.168.0.x'`|IPs séparées par des virgules|
 
 ## Marque
 
@@ -162,15 +174,6 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`main_color`|Couleur des bandeaux|`#51CAE9`|code hexa|
 |`local_currency_name`|Nom de la monaie locale|`'monnaie locale'`|euro, dollard|
 
-## Contrôle de l'adresse IP
-
-> Whether to enable IP check of the spot
-
-|Paramètre|Détail|Exemple de valeur|Note|
-|---|---|---|---|
-|`enable_place_local_ip_address_check`||`true / false`||
-|`place_local_ip_address`|permet de restreindre l'accès à certaines pages (inscription d'un adhérent par exemple) en fonction de l'IP du client.|`'127.0.0.1,192.168.0.x'`|IPs séparées par des virgules|
-
 ## Adhésion
 
 > Registration
@@ -179,6 +182,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |---|---|---|---|
 |`registration_duration`|Durée de l'adhésion|`'1 year'`|année|
 |`registration_every_civil_year`|L'adhésion doit-elle être renouvelée à chaque nouvelle année civile ?|`false`|true / false|
+|`registration_manual_enabled`|Permet d'afficher le bouton "Nouvelle adhésion"|`true`|true / false|
 
 ## Créneaux
 
@@ -186,25 +190,20 @@ The Routing component maps an HTTP request to a set of configuration variables.
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`due_duration_by_cycle`|Le nombre d'heures de bénévolat nécessaires par cycle|`180`(3h)|en minutes|
+|`due_duration_by_cycle`|Le nombre d'heures de bénévolat nécessaires par membre par cycle|`180`(3h)|en minutes|
 |`min_shift_duration`|Durée minimale d'un créneau à réaliser dans un cycle|`90`|en minutes|
 |`cycle_duration`|Durée d'un cycle|`'28 days'`|en jours|
 |`cycle_type`|Type de cycle|`'abcd'`|'abcd' / null|
 |`new_users_start_as_beginner`|Si `true`: les nouveaux membres doivent être inscrits par un administrateur à leur premier créneau|`true`|true / false|
-|`allow_extra_shifts`|Permettre de faire des créneaux supplémentaires dans un cycle|`true`|true / false|
+|`allow_extra_shifts`|Permet aux membres de faire des créneaux supplémentaires dans un cycle|`true`|true / false|
 |`max_time_in_advance_to_book_extra_shifts`|Nombre de jours max pour réserver un créneau supplémentaire|`'3 days'`|en jours|
 |`display_gauge`|Affichage de la jauge sur la page d'accueil|`true`|true / false|
 |`time_after_which_members_are_late_with_shifts`|Retard maximal accepté au-delà duquel l'accès à l'épicerie n'est plus autorisée|`-9`|en heures|
 |`reserve_new_shift_to_prior_shifter`|Pour pré-réserver le nouveau créneau au membre l'ayant fait précédement (la durée de pré-réservation est spécifiée dans l'instruction app:shift:free $(date -d "+24 days" +\%Y-\%m-\%d de la CRONTAB)|`true`|true / false|
 |`forbid_shift_overlap_time`||`30`|en minutes|
 |`max_time_at_end_of_shift`|Permet aux membres de cumuler un peu de temps supplémentaire dans leur compteur temps, dans la limite de cette valeur (sinon ce supplément est "régulé à 0" à la fin du cycle)|`0`|en minutes|
-|`forbid_own_shift_book_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux|`false`|true / false|
-|`forbid_own_shift_free_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux|`false`|true / false|
-|`forbid_own_shift_validate_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux|`false`|true / false|
-|`forbid_own_timelog_new_admin`|Restreindre ce que l'admin peut faire sur ses propres créneaux|`false`|true / false|
 |`display_name_shifters`|Affichage du prénom et l'initiale du nom des équipiers dans le planning|`false`|true / false|
 |`max_nb_of_past_cycles_to_display`|Nombre maximal de créneaux passés à afficher|`3`|nombre|
-|`time_log_saving_shift_free_allow_only_if_enough_saving`|Si `false`, alors le membre peut annuler un créneau dont la durée dépasserait son compteur épargne.|`false`|true / false|
 |`reserve_new_shift_to_prior_shifter_delay`|Pouréfinir le délai à afficher dans le mail de pré-reservation. Ce délai est simplement indicatif, c'est la commande FreeReservedShiftsCommand qui gère la libération des créneaux.| `3`| nombre de jours|
 
 ### Créneaux fixes
@@ -234,7 +233,8 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
 |`use_time_log_saving`|La possibilité de mettre du "temps" de côté (épargne). Voir l'issue [#684](https://github.com/elefan-grenoble/gestion-compte/issues/684)|`false`|true / false|
-|`time_log_saving_shift_free_min_time_in_advance_days`||`null`|jours|
+|`time_log_saving_shift_free_min_time_in_advance_days`|Si cette valeur est définie, alors un membre ne pourra pas annuler lui-même un créneau qui a lieu dans moins de X jours|`null`, `10`|jours|
+|`time_log_saving_shift_free_allow_only_if_enough_saving`|Si `false`, alors le membre peut annuler un créneau dont la durée dépasserait son compteur épargne|`false`|true / false|
 
 ## Utilisateurs
 
@@ -244,8 +244,8 @@ The Routing component maps an HTTP request to a set of configuration variables.
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`profile_display_task_list`|pour cacher le bouton "Tâches en cours" du profil des membres.|`true`|true / false|
-|`profile_display_time_log`|pour permettre d afficher (ou pas) le compteur de temps dans le profil des membres et permettre à chaque membre de consulter sa propre log|`true`|true / false|
+|`profile_display_task_list`|pour cacher le bouton "Tâches en cours" du profil des membres|`true`|true / false|
+|`profile_display_time_log`|pour permettre d afficher (ou pas) le compteur temps dans le profil des membres|`true`|true / false|
 |`profile_display_shift_free_log`|pour permettre d afficher (ou pas) l'historique des créneaux annulés par le membre|`true`|true / false|
 |`display_freeze_account`|pour autoriser les membres à geler eux-même leur compte|`true`|true / false|
 |`display_freeze_account_false_message`|Message affiché quand le gel du compte n'est pas autorisé|`"Le gel de compte n'est pas autorisé."`|texte|
@@ -266,7 +266,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`maximum_nb_of_beneficiaries_in_membership`|Nombre maximal de bénéficiaires par membre|`2`|nombre|
+|`maximum_nb_of_beneficiaries_in_membership`|Nombre maximal de bénéficiaires par membre|`1`, `2`|nombre|
 |`member_withdrawn_icon`||`'∅'`||
 |`member_withdrawn_material_icon`||`'block'`||
 |`member_withdrawn_background_color`||`rgba(255, 50, 0, 0.2)`||
@@ -294,8 +294,11 @@ The Routing component maps an HTTP request to a set of configuration variables.
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`admin_member_display_shift_free_log`|Le membre peut déjà voir l'historique de ses créneaux annulés dans son profil.
-Si `true`, on rajoute ce tableau coté admin.|`true`|true / false|
+|`admin_member_display_shift_free_log`|Sur la page admin d'un membre, afficher une section avec l'historique de ses créneaux annulés|`true`|true / false|
+|`forbid_own_shift_book_admin`|Empecher un admin de réserver son propre créneau|`false`|true / false|
+|`forbid_own_shift_free_admin`|Empecher un admin de libérer son propre créneau|`false`|true / false|
+|`forbid_own_shift_validate_admin`|Empecher un admin de se valider son propre créneau|`false`|true / false|
+|`forbid_own_timelog_new_admin`|Empecher un admin de se rajouter un log de temps|`false`|true / false|
 
 ## Evénements
 
@@ -303,7 +306,7 @@ Si `true`, on rajoute ce tableau coté admin.|`true`|true / false|
 
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
-|`max_event_proxy_per_member`|permet de configurer le nombre maximal de procurations qu'un membre peut porter|`1`|nombre|
+|`max_event_proxy_per_member`|Configurer le nombre maximal de procurations qu'un membre peut porter|`1`, `2`|nombre|
 
 ## Horaires d'ouverture
 
@@ -353,4 +356,3 @@ Si `true`, on rajoute ce tableau coté admin.|`true`|true / false|
 |`logging.swiftmailer.enabled`||`false`|true /false|
 |`logging.swiftmailer.level`||`'critical'`||
 |`logging.swiftmailer.recipient`||`~`||
-
