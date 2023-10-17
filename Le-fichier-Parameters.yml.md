@@ -205,6 +205,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`display_name_shifters`|Affichage du prénom et l'initiale du nom des équipiers dans le planning|`false`|true / false|
 |`max_nb_of_past_cycles_to_display`|Nombre maximal de créneaux passés à afficher|`3`|nombre|
 |`time_log_saving_shift_free_allow_only_if_enough_saving`|Si `false`, alors le membre peut annuler un créneau dont la durée dépasserait son compteur épargne.|`false`|true / false|
+|`reserve_new_shift_to_prior_shifter_delay`|Pouréfinir le délai à afficher dans le mail de pré-reservation. Ce délai est simplement indicatif, c'est la commande FreeReservedShiftsCommand qui gère la libération des créneaux.| `3`| nombre de jours|
 
 ### Créneaux fixes
 
