@@ -247,6 +247,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |`profile_display_task_list`|pour cacher le bouton "Tâches en cours" du profil des membres|`true`|true / false|
 |`profile_display_time_log`|pour permettre d afficher (ou pas) le compteur temps dans le profil des membres|`true`|true / false|
 |`profile_display_shift_free_log`|pour permettre d afficher (ou pas) l'historique des créneaux annulés par le membre|`true`|true / false|
+|`profile_display_period_position_free_log`|pour permettre d afficher (ou pas) l'historique des postes fixes annulés par le membre (utile pour les coops qui ont `use_fly_and_fixed`)|`true`|true / false|
 |`display_freeze_account`|pour autoriser les membres à geler eux-même leur compte|`true`|true / false|
 |`display_freeze_account_false_message`|Message affiché quand le gel du compte n'est pas autorisé|`"Le gel de compte n'est pas autorisé."`|texte|
 
@@ -295,6 +296,7 @@ The Routing component maps an HTTP request to a set of configuration variables.
 |Paramètre|Détail|Exemple de valeur|Note|
 |---|---|---|---|
 |`admin_member_display_shift_free_log`|Sur la page admin d'un membre, afficher une section avec l'historique de ses créneaux annulés|`true`|true / false|
+|`admin_member_display_period_position_free_log`|Sur la page admin d'un membre, afficher une section avec l'historique de ses postes fixes annulés (utile pour les coops qui ont `use_fly_and_fixed`)|`true`|true / false|
 |`forbid_own_shift_book_admin`|Empecher un admin de réserver son propre créneau|`false`|true / false|
 |`forbid_own_shift_free_admin`|Empecher un admin de libérer son propre créneau|`false`|true / false|
 |`forbid_own_shift_validate_admin`|Empecher un admin de se valider son propre créneau|`false`|true / false|
