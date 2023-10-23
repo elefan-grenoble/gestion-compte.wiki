@@ -2,7 +2,7 @@
 
 |Dans le code|Dans l'interface|Détails, usage|
 |------------|----------------|--------------|
-|`User` (FosUser)|L'utilisateur (e-mail et mot de passe)|En règle général rattaché en "one-to-one" à un bénéficiaire|
+|`User` (FosUser)|L'utilisateur|Un e-mail et mot de passe ; en règle général rattaché en "one-to-one" à un bénéficiaire|
 |`Beneficiary`|Bénéficiaire|L'entité sur laquelle repose beaucoup de choses|
 |`Membership`|Membre|L'entité qui porte l'adhésion ; le numéro de membre ; ...). Peut avoir 1 ou plusieurs bénéficiaires|
 |`Registration`|Adhésion|Rattachée à un Membership. Permet de savoir si le membre est bien à jour d'adhésion (possible de contourner pour les coopératives)|
