@@ -1,5 +1,3 @@
-dernière mise à jour : Avril 2020
-
 ## Nomenclature
 
 |Dans le code|Dans l'interface|
@@ -28,7 +26,7 @@ dernière mise à jour : Avril 2020
 |`Service`|Service tiers avec connection OAuth|
 |`ShiftFreeLog`, `PeriodPositionFreeLog`, `SwipeCardLog`|Logger des actions|
 
-## Diagram de la base de donnée
+## Diagramme de la base de données
 
 ![image](https://i.ibb.co/FhMN2WM/Carte-BDD-espace-membre.png)
 
