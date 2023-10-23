@@ -2,10 +2,10 @@
 
 |Dans le code|Dans l'interface|Détails, usage|
 |------------|----------------|--------------|
-|`Membership`|Membre|'entité qui porte l'adhésion ; le numéro de membre ; ...). Peut avoir 1 ou plusieurs bénéficiaires|
-|`Beneficiary`|Bénéficiaire|L'entité sur laquelle repose beaucoup de choses|
 |`User` (FosUser)|L'utilisateur (e-mail et mot de passe)|En règle général rattaché en "one-to-one" à un bénéficiaire|
-|`Registration`|Adhésion||
+|`Beneficiary`|Bénéficiaire|L'entité sur laquelle repose beaucoup de choses|
+|`Membership`|Membre|L'entité qui porte l'adhésion ; le numéro de membre ; ...). Peut avoir 1 ou plusieurs bénéficiaires|
+|`Registration`|Adhésion|Rattachée à un Membership. Permet de savoir si le membre est bien à jour d'adhésion (possible de contourner pour les coopératives)|
 |`Job`|Poste de bénévolat|Chaque créneau doit être rattaché à un poste|
 |`Shift`|Créneau|Un lot de créneaux le même jour des horaires & job identique est appelé un `ShiftBucket`|
 |`Period`|Créneau type|L'ensemble représente la "Semaine type" : la base pour générer ensuite les créneaux.|
