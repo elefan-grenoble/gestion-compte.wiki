@@ -25,6 +25,7 @@
 |`Code`|Code généré pour le boitier à clef||
 |`SocialNetwork`|Réseau social|S'afficheront dans le footer|
 |`Service`|Service tiers avec connection OAuth||
+|`ProcessUpdate`|Gestion des procédures|???|
 |`ShiftFreeLog`, `PeriodPositionFreeLog`, `SwipeCardLog`|Logger des actions||
 
 ## Diagramme de la base de données
