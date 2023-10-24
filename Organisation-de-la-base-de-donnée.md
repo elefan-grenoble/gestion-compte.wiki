@@ -31,4 +31,4 @@
 
 ![image](https://i.ibb.co/FhMN2WM/Carte-BDD-espace-membre.png)
 
-Avril 2020 (à mettre à jour)
+Avril 2020 / https://yuml.me/edit/66888c7d (à mettre à jour)
