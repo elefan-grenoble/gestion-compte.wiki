@@ -1,6 +1,7 @@
 Quand un membre à le role "gestion des utilisateurs" il peut : 
 
 ## Consulter la liste des membres
+
 À partir de cette page, on peut consulter toutes les fiches de membres et les modifier
 On peut aussi, avec l'outil de filtre, trier les membres en fonction de plusieurs caractéristiques, exporter un fichier CSV ou encore leur envoyer un mail.
 
@@ -18,3 +19,10 @@ Sur cette page, plusieurs options sont possibles :
 * Relancer les adhésions expirés (l'expiration est paramétrable)
 * Ajouter un post-it : cela permet d'informer les personnes qui font les adhésions.
 
+## Créer un utilisateur non-membre
+
+Exemple ci-dessous pour un compte non-membre admin. Mot de passe à réinitialiser lors de la première connexion.
+
+```
+INSERT INTO fos_user (username, username_canonical, email, email_canonical, enabled, password, roles) VALUES ('prenom', 'prenom', 'prenom.nom@example.com', 'prenom.nom@example.com', 1, 'password', 'a:1:{i:0;s:10:"ROLE_ADMIN";}');
+```
