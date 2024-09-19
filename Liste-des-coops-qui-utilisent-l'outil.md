@@ -19,4 +19,4 @@ https://forum.supermarches-cooperatifs.fr/t/vue-densemble-des-outils-et-logiciel
 |[Lalouet'Coop](https://www.lalouetcoop.fr/)|Les Herbiers (Vendée, France)||
 |[L'Entrepot' de Maubray](https://www.lentrepotdemaubray.be/)|Maubray (Belgique)||
 |[Scopéli](https://www.scopeli.fr/)|Nantes (France)||
-||||
+|?|||
