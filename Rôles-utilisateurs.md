@@ -2,9 +2,20 @@
 
 ## Fonctionnalités par rôle
 
+### Gestion des adhésions (ROLE_USER_VIEWER)
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/6bd0271d-195a-4a43-8590-2b58bfbeea6d)|10/2022|
+
 ### Gestion des utilisateurs (ROLE_USER_MANAGER)
 
 > Inscription de nouveaux membres et leur gestion dans le répertoire.
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/1a1575b8-c03f-4d91-9bca-2c1611ee16a5)|10/2022|
+|/member/:member_number|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/5663c8ee-5010-4c62-b45d-c199718173bb)|2023 ?|
 
 Quand un membre à le role "gestion des utilisateurs" il peut : 
 
@@ -17,8 +28,6 @@ On peut aussi, avec l'outil de filtre, trier les membres en fonction de plusieur
 
 Un membre peut avoir 1 ou plusieurs bénéficiaires (paramètre `maximum_nb_of_beneficiaries_in_membership`)
 
-![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/5663c8ee-5010-4c62-b45d-c199718173bb)
-
 ## Enregistrer des adhésions
 Sur cette page, plusieurs options sont possibles :
 * Enregistrer un nouvelle adhésion en remplissant tous les champs de la fiche.
@@ -29,7 +38,11 @@ Sur cette page, plusieurs options sont possibles :
 
 ## Gestion des créneaux & de la semaine type (ROLE_SHIFT_MANAGER)
 
-> Un membre qui a ce rôle peut gérer les créneaux et créer [[un créneau ponctuel|Organisation-des-créneaux#générer-des-créneaux]]. Il peut aussi gérer [[la semaine type|La-semaine-type]].
+> Un membre qui a ce rôle peut gérer les créneaux et créer [[un créneau ponctuel|Organisation-des-créneaux#générer-des-créneaux]]. Il peut aussi gérer [[la semaine type|La-semaine-type]]
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/df0a101a-dac3-4f45-97c0-50994e4afa16)|10/2022|
 
 ### Gestion des créneaux
 
@@ -47,15 +60,13 @@ L'outil de filtre permet aussi de consulter les semaines précédentes du planni
 
 Voir [[La semaine type|La-semaine-type]]
 
-## Gestion des procédures/nouveautés (ROLE_PROCESS_MANAGER)
-
-Cet outil permet à ceux qui ont le rôle gestion des procédures d'annoncer sur une page dédié les nouveautés.
-
-Celles-ci génère aussi des notifications sur la page afin d'indiquer les dernières nouveautés.
-
 ## Gestion finance (ROLE_FINANCE_MANAGER)
 
 > Permet de consulter les adhésions.
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/cf0528e7-aeec-46c1-a641-44219d9335ab)|10/2022|
 
 Ce rôle permet d’accéder à deux interfaces : 
 
@@ -68,9 +79,24 @@ Par contre, il n'est pas possible d'en faire un export. Un autre outil, Adminer,
 
 Si vous collecter les adhésions avec Helloasso, son API permet d'enregistrer les paiements. Voir section [[superadmin]] pour plus de détails.
 
+## Gestion des procédures/nouveautés (ROLE_PROCESS_MANAGER)
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/956429c7-33ea-4955-b0c1-3143d54801e5)|10/2022|
+
+Cet outil permet à ceux qui ont le rôle gestion des procédures d'annoncer sur une page dédié les nouveautés.
+
+Celles-ci génère aussi des notifications sur la page afin d'indiquer les dernières nouveautés.
+
 ## Administrateur (ROLE_ADMIN)
 
 > Actions sensibles comme la génération de créneaux.
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/35e5d759-cb84-45a5-9cdc-c5eb72689f71)|10/2022|
+|/admin|![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/08f0871d-3ca4-4d29-8381-f24c7c07d709)|2023 ?|
 
 Ce rôle cumule tous les précédents : gestions de membres, des nouveautés et des finances.
 
@@ -88,13 +114,13 @@ Il permet certaines fonctionnalités en plus :
   * [[Modifier la page d'accueil]]
 * Créé des modèles d'email.
 
-Page d'administration
-
-![image](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/08f0871d-3ca4-4d29-8381-f24c7c07d709)
-
 ## Super Admin (ROLE_SUPER_ADMIN)
 
 > Options supplémentaires pour configurer l'outil et ajouter des rôles.
+
+|Page|Image|Détails|
+|---|---|---|
+|/admin|![image](https://github.com/user-attachments/assets/0e1f3333-d03f-40e7-8e2c-71c4093546ef)|10/2022|
 
 Ce rôle est unique et il se paramètre à partir du fichier de config.
 Il permet toutes les fonctionnalités et en plus de :
