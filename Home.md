@@ -71,7 +71,7 @@ Fonctionnalité optionnelle.
 L'attribution de badges et leur lecture.
 L'espace membre permet avec un raspberryPi de créé un lecteur de badge qui affiche si la personne est à jour de son bénévolat.
 
-### [[Le boîtier à clefs]]
+### [[Le boitier à clefs]]
 
 Permet de gérer un boitier à clefs dont le code change à chaque jour.
 
