@@ -1,0 +1,22 @@
+## Forum intercoop
+
+https://forum.supermarches-cooperatifs.fr/t/vue-densemble-des-outils-et-logiciels-de-gestion-du-supermarche/1756
+
+## Liste des coops
+
+|Nom de la coop|Ville|Détails|
+|---|---|---|
+|[POP la Coop](https://www.poplacoop.fr/)|Marly Le Roi, Yvelines (France)||
+|[Breizhicoop](https://www.breizhicoop.fr/)|Rennes (France)||
+|[Coop des Vénètes](https://www.coopdesvenetes.bzh/)|Vannes (France)||
+|[La Roch'coop](https://larochcoop.fr/)|La Rochelle (France)||
+|[La Fourmilière](http://coop-lafourmiliere.fr/)|Saint-Etienne (France)||
+|[La Coop des Dômes](http://www.coopdesdomes.fr/)|Clermont-Ferrand (France)||
+|[Grande Epicerie Générale (GEG)](https://boutique.grandeepiceriegenerale.fr/)|Nancy (France)||
+|[NiceCoop](http://nicecoop.fr/)|Nice (France)||
+|[Les 400 Coop](https://les400coop.fr/)|Paris (France)||
+|[La French Coop](https://lafrenchcoop.fr/site/)|Asnières-sur-Seine (France)||
+|[Lalouet'Coop](https://www.lalouetcoop.fr/)|Les Herbiers (Vendée, France)||
+|[L'Entrepot' de Maubray](https://www.lentrepotdemaubray.be/)|Maubray (Belgique)||
+|[Scopéli](https://www.scopeli.fr/)|Nantes (France)||
+||||
