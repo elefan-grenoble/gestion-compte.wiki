@@ -1,5 +1,9 @@
 ## Introduction
 
+||Image|Détails|
+|---|---|---|
+|Hiéarachie des rôles|![image](https://github.com/user-attachments/assets/85c0735a-2101-4141-b2de-36d0ca46699a)|10/2022<br>(les bulles vertes correspondent au fonctionnement de l'elefan)|
+
 ## Fonctionnalités par rôle
 
 ### Gestion des adhésions (ROLE_USER_VIEWER)
