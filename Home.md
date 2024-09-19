@@ -2,7 +2,7 @@
 
 Ce wiki décrit les principales fonctionnalités de "l'espace membre" pour les administrateurs.
 
-Pour un support de formation, des procédures pour bénévoles voir par exemple celles de [https://drive.google.com/drive/folders/1YmYZLrChTG57Zg0KnW6QBDdkXGLJSMEc?usp=sharing: Breizhicoop]
+Pour un support de formation, des procédures pour bénévoles voir par exemple celles de [[Breizhicoop|https://drive.google.com/drive/folders/1YmYZLrChTG57Zg0KnW6QBDdkXGLJSMEc?usp=sharing:]]
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -50,7 +50,9 @@ voir le fichier [README.md#Installation](https://github.com/elefan-grenoble/gest
 
 ### [[Organisation des créneaux]]
 
-## Répertoire pour les membres
+### [[Rôles utilisateurs]]
+
+## Fonctionnalités accessibles aux membres
 
 Cette section décrit les fonctionnalités que les utilisateurs peuvent utiliser et consulter, à l'exception de la gestion des créneaux qui est décrite plus bas.
 
@@ -75,9 +77,9 @@ Fonctionnalité optionnelle.
 L'attribution de badges et leur lecture.
 L'espace membre permet avec un raspberryPi de créé un lecteur de badge qui affiche si la personne est à jour de son bénévolat.
 
-### [[Le boitier à clefs]]
+### [[Le boîtier à clefs]]
 
-Permet de gérer un boitier à clefs dont le code chance à chaque jour.
+Permet de gérer un boitier à clefs dont le code change à chaque jour.
 
 ### [[Les commissions]]
 
@@ -95,6 +97,3 @@ Annoncer des événements et même organiser des AG.
 
 Personnalisation du menu principal pour y ajouter des liens externes.
 
-## Fonctionnalités par rôle
-
-Voir [[Rôles utilisateurs|Rôles-utilisateurs]]
