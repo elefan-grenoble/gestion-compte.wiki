@@ -1,21 +1,15 @@
 
 Auteur: Sylvain Martin
+
 Date: 31-jul-2022
-
-- [[#Clear the cache|Clear the cache]]
-- [[#Anonymizing the data base|Anonymizing the data base]]
-- [[#Dumping the asset|Dumping the asset]]
-- [[#User management|User management]]
-	- [[#User management#Introduction|Introduction]]
-	- [[#User management#List of commands|List of commands]]
-
 
 ## Clear the cache
 ```shell
 php bin/console cache:clear
 ```
 
-## Anonymizing the data base 
+## Anonymize the database
+
 A script helps to anonymizing the database by replacing the first and last name, the email, the physical address (street, zip code and city) and the phone number of each beneficiary. But it does not change the message text exchanged with the beneficiaries.
 The script also updates the Commission table (name and description)
 
@@ -23,7 +17,8 @@ The script also updates the Commission table (name and description)
 php bin/console app:anonymize
 ```
 
-## Dumping the asset
+## Dumping the assets
+
 The application use [assetic](https://symfony.com/doc/3.4/frontend/assetic/asset_management.html#assetic-including-css) to manage static assets (like js, and css files). to 'dump' them (meaning to install them at the right place). one should execute the following command:
 
 ```shell
@@ -37,22 +32,23 @@ to install new assets from the bundles web assets (under a public directory ``sr
 php bin/console assets:install                           
 ```
 
-
 ## User management
 
 ### Introduction
-The users are manage by [FOSUserBundle](https://github.com/FriendsOfSymfony/FOSUserBundle). The documentation can be found [here](https://github.com/FriendsOfSymfony/FOSUserBundle/tree/master/Resources/doc).
+
+The users are managed by [FOSUserBundle](https://github.com/FriendsOfSymfony/FOSUserBundle). The documentation can be found [here](https://github.com/FriendsOfSymfony/FOSUserBundle/tree/master/Resources/doc).
 the most useful Symfony console commands in dev mod are:
 
 ```shell
-# Activate a user manually (with out needed a confirmation email) 
+# Activate a user manually (without needing a confirmation email) 
 php bin/console fos:user:activate $username
 
-# change a user password
+# change a user's password
 php bin/console fos:user:change-password $username newp@ssword
 ```
 
 ### List of commands
+
 | command                        | Description                            |
 | -------------------------------| -------------------------------------- |
 |fos:oauth-server:clean          |  Clean expired tokens                  |
@@ -64,7 +60,15 @@ php bin/console fos:user:change-password $username newp@ssword
 |fos:user:demote                 |  Demote a user by removing a role      |
 |fos:user:promote                |  Promotes a user by adding a role      |   
 
-## Loggin server:
+### Créer un utilisateur non-membre
+
+Exemple ci-dessous pour un compte non-membre admin. Mot de passe à réinitialiser lors de la première connexion.
+
+```
+INSERT INTO fos_user (username, username_canonical, email, email_canonical, enabled, password, roles) VALUES ('prenom', 'prenom', 'prenom.nom@example.com', 'prenom.nom@example.com', 1, 'password', 'a:1:{i:0;s:10:"ROLE_ADMIN";}');
+```
+
+## Server logs
 
 To follow logs in real time, execute the following command:  
 ```shell
@@ -75,6 +79,5 @@ bin/console server:log -vv`
 
 ```bash
 sudo su -l www-data -s /bin/bash
-
 ```
 
