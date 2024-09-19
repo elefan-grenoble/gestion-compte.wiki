@@ -68,6 +68,14 @@ Exemple ci-dessous pour un compte non-membre admin. Mot de passe à réinitialis
 INSERT INTO fos_user (username, username_canonical, email, email_canonical, enabled, password, roles) VALUES ('prenom', 'prenom', 'prenom.nom@example.com', 'prenom.nom@example.com', 1, 'password', 'a:1:{i:0;s:10:"ROLE_ADMIN";}');
 ```
 
+### Ajouter un rôle
+
+```
+// à une formation
+SELECT * from formation;
+UPDATE formation SET roles = 'a:2:{i:0;s:17:"ROLE_USER_MANAGER";i:1;s:20:"ROLE_PROCESS_MANAGER";}' WHERE id = 30;
+```
+
 ## Server logs
 
 To follow logs in real time, execute the following command:  
