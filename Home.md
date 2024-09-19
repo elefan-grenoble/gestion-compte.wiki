@@ -97,31 +97,4 @@ Personnalisation du menu principal pour y ajouter des liens externes.
 
 ## Fonctionnalités par rôle
 
-Cette section décrit les fonctionnalités auxquelles ont accès les différents niveaux d'administrateurs.
-
-### [[Gestion des utilisateurs]]
-
-Inscription de nouveaux membres et leur gestion dans le répertoire.
-
-### [[Gestion des créneaux]] et [[Gestion de la semaine type]]
-
-* Un membre normal peut choisir son créneau
-* Un membre administrateur peut voir les membres inscrits aux créneaux passés et à venir, et les modifier
-* Un membre administrateur peut définir la semaine type (les créneaux seront ensuite générés à partir de cette page)
-
-### [[Gestion des procédures (nouveautés)]]
-
-Page pour gérer les nouvelles procédures.
-
-### [[Gestion finance]]
-
-Permet de consulter les adhésions.
-
-### [[Administrateur]]
-
-Action sensible comme la génération de créneaux.
-
-### [[Super Admin]]
-
-Options supplémentaires pour configurer l'outil et ajouter des rôles.
-
+Voir [[Rôles-utilisateurs]]
