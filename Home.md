@@ -97,4 +97,4 @@ Personnalisation du menu principal pour y ajouter des liens externes.
 
 ## Fonctionnalités par rôle
 
-Voir [[Rôles-utilisateurs]]
+Voir [[Rôles utilisateurs|Rôles-utilisateurs]]
