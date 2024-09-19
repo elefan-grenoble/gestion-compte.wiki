@@ -1,3 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+- [Fonctionnalités par rôle](#fonctionnalit%C3%A9s-par-r%C3%B4le)
+  - [Gestion des adhésions (ROLE_USER_VIEWER)](#gestion-des-adh%C3%A9sions-role_user_viewer)
+  - [Gestion des utilisateurs (ROLE_USER_MANAGER)](#gestion-des-utilisateurs-role_user_manager)
+    - [Consulter la liste des membres](#consulter-la-liste-des-membres)
+    - [Voir la fiche d'un membre](#voir-la-fiche-dun-membre)
+- [Enregistrer des adhésions](#enregistrer-des-adh%C3%A9sions)
+- [Gestion des créneaux & de la semaine type (ROLE_SHIFT_MANAGER)](#gestion-des-cr%C3%A9neaux--de-la-semaine-type-role_shift_manager)
+  - [Gestion des créneaux](#gestion-des-cr%C3%A9neaux)
+  - [Gestion de la semaine type](#gestion-de-la-semaine-type)
+- [Gestion finance (ROLE_FINANCE_MANAGER)](#gestion-finance-role_finance_manager)
+  - [Gérer les adhésions/réadhésions](#g%C3%A9rer-les-adh%C3%A9sionsr%C3%A9adh%C3%A9sions)
+  - [Paiement HelloAsso](#paiement-helloasso)
+- [Gestion des procédures/nouveautés (ROLE_PROCESS_MANAGER)](#gestion-des-proc%C3%A9duresnouveaut%C3%A9s-role_process_manager)
+- [Administrateur (ROLE_ADMIN)](#administrateur-role_admin)
+- [Super Admin (ROLE_SUPER_ADMIN)](#super-admin-role_super_admin)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Introduction
 
 ||Image|Détails|
