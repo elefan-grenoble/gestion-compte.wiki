@@ -18,7 +18,7 @@ https://forum.supermarches-cooperatifs.fr/t/vue-densemble-des-outils-et-logiciel
 |[Les 400 Coop](https://les400coop.fr/)|Paris|France|||
 |[La French Coop](https://lafrenchcoop.fr/site/)|Asnières-sur-Seine|France|||
 |[Lalouet'Coop](https://www.lalouetcoop.fr/)|Les Herbiers (Vendée)|France|||
-|[Scopéli](https://www.scopeli.fr/)|Nantes|France|v1.45.9 ?||
+|[Scopéli](https://www.scopeli.fr/)|Nantes|France|v1.45.9 ?|@chriskaya|
 |[La Mouette](https://www.lamouette-coop.fr/)|Le Havre|France|||
 |[L'Entrepot' de Maubray](https://www.lentrepotdemaubray.be/)|Maubray|Belgique|||
 |?|||||
