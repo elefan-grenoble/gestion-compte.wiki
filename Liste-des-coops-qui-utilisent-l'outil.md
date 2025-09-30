@@ -6,6 +6,7 @@ https://forum.supermarches-cooperatifs.fr/t/vue-densemble-des-outils-et-logiciel
 
 |Nom de la coop|Ville|Détails|
 |---|---|---|
+|[L'éléfàn](https://lelefan.org)|Grenoble (France)||
 |[POP la Coop](https://www.poplacoop.fr/)|Marly Le Roi, Yvelines (France)||
 |[Breizhicoop](https://www.breizhicoop.fr/)|Rennes (France)||
 |[Coop des Vénètes](https://www.coopdesvenetes.bzh/)|Vannes (France)||
