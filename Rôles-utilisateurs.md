@@ -3,6 +3,8 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
+- [Liste des rôles](#liste-des-r%C3%B4les)
+- [Gérer les rôles](#g%C3%A9rer-les-r%C3%B4les)
 - [Fonctionnalités par rôle](#fonctionnalit%C3%A9s-par-r%C3%B4le)
   - [Gestion des adhésions (ROLE_USER_VIEWER)](#gestion-des-adh%C3%A9sions-role_user_viewer)
   - [Gestion des utilisateurs (ROLE_USER_MANAGER)](#gestion-des-utilisateurs-role_user_manager)
@@ -26,6 +28,35 @@
 ||Image|Détails|
 |---|---|---|
 |Hiéarachie des rôles|![image](https://github.com/user-attachments/assets/85c0735a-2101-4141-b2de-36d0ca46699a)|10/2022<br>(les bulles vertes correspondent au fonctionnement de l'elefan)|
+
+## Liste des rôles
+
+Voir la liste dans `app/config/security.yml`
+
+|Rôle|Détails|
+|-|-|
+|ROLE_ADMIN_PANEL|s:16|
+|ROLE_USER_VIEWER|s:16|
+|ROLE_USER_MANAGER|s:17|
+|ROLE_SHIFT_MANAGER|s:18|
+|ROLE_FINANCE_MANAGER|s:20|
+|ROLE_ADMIN|s:10|
+|ROLE_SUPER_ADMIN|s:16|
+|ROLE_OAUTH_LOGIN|s:16|
+
+## Gérer les rôles
+
+Ils peuvent être donnés via l'entité `Formation`.
+Et visualisé dans la page "Liste des formations".
+
+Exemple de requête SQL
+```
+UPDATE formation SET roles = 'a:2:{i:0;s:17:"ROLE_USER_MANAGER";i:1;s:20:"ROLE_PROCESS_MANAGER";}' WHERE id = 30;
+```
+- 'id' de la formation
+- 'a:2' nombre de roles
+- 'i:0', 'i:1' position
+- 's:17' longueur du nom du rôle
 
 ## Fonctionnalités par rôle
 
@@ -94,7 +125,7 @@ Voir [[La semaine type|La-semaine-type]]
 |---|---|---|
 |/admin|![image](https://github.com/user-attachments/assets/cf0528e7-aeec-46c1-a641-44219d9335ab)|10/2022|
 
-Ce rôle permet d’accéder à deux interfaces : 
+Ce rôle permet d’accéder à deux interfaces :
 
 ### Gérer les adhésions/réadhésions
 

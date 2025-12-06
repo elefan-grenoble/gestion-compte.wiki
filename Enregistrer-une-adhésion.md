@@ -7,6 +7,12 @@
 - [Etape 2 : le nouveau membre valide sa pré-adhésion](#etape-2--le-nouveau-membre-valide-sa-pr%C3%A9-adh%C3%A9sion)
 - [Etape 3 : finalisation de l'inscription](#etape-3--finalisation-de-linscription)
 - [Etape 4 : adhésion via HelloAsso](#etape-4--adh%C3%A9sion-via-helloasso)
+- [Informations complémentaires](#informations-compl%C3%A9mentaires)
+  - [Paramètres](#param%C3%A8tres)
+  - [Je ne suis pas une association](#je-ne-suis-pas-une-association)
+  - [Ré-adhésion](#r%C3%A9-adh%C3%A9sion)
+  - [Commande app:member:update_payments](#commande-appmemberupdate_payments)
+  - [Commande app:member:close](#commande-appmemberclose)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -42,8 +48,6 @@ On peut aller ensuite directement à l'Etape 3.
 |Il est possible de renvoyer un e-mail au nouveau membre, en cliquant sur le bouton "Relancer" (`onAnonymousBeneficiaryRecall`)|Object de l'e-mail : Bienvenue à My Local Coop, souhaites-tu te présenter ?|
 |Cet e-mail contient un lien vers un formulaire pour remplir ses coordonnées||
 
-
-
 ## Etape 3 : finalisation de l'inscription
 
 E-mail `sendConfirmationEmailMessage` avec un lien pour définir son mot de passe.
@@ -58,3 +62,38 @@ E-mail `sendConfirmationEmailMessage` avec un lien pour définir son mot de pass
 |En cliquant sur le lien, il arrive sur une page avec quelques détails|![Screenshot from 2023-09-19 19-15-20](https://github.com/elefan-grenoble/gestion-compte/assets/7147385/e25a81e9-64db-4cd7-82cc-da3749bb4b1c)|
 |Le membre adhère via HelloAsso||
 |L'adhésion est prise en compte par l'espace membre dans les X minutes||
+
+## Informations complémentaires
+
+### Paramètres
+
+|Paramètre|Détail|Exemple|
+|-|-|-|
+|registration_duration||'1 year'|
+||registration_every_civil_year|true|
+|registration_manual_enabled||true|
+|helloasso_registration_campaign_url|||
+|helloasso_campaign_id|||
+|helloasso_api_key|||
+|helloasso_api_password|||
+|helloasso_api_base_url|||
+
+### Je ne suis pas une association
+
+Pour contourner, mettre une valeur élévée au paramètre `registration_duration`. Par exemple '99 years'.
+
+### Ré-adhésion
+
+Possible seulement à moins de 28 jours de la fin de la dernière adhésion.
+
+### Commande app:member:update_payments
+
+Commande pour récupérér depuis HelloAsso les dernières adhésions.
+
+Avec un paramètre 'delay'.
+- exemple : à Grenoble, on a mis '2 day'
+
+### Commande app:member:close
+
+Permet de clôturer les comptes des membres qui n'ont pas réadhéré passée une certaine période.
+- exemple : à Grenoble, on lance cette commande avec le paramètre '2 months', pour clôturer les comptes fin février.
