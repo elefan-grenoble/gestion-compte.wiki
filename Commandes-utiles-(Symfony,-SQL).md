@@ -76,6 +76,16 @@ SELECT * from formation;
 UPDATE formation SET roles = 'a:2:{i:0;s:17:"ROLE_USER_MANAGER";i:1;s:20:"ROLE_PROCESS_MANAGER";}' WHERE id = 30;
 ```
 
+## Shift management
+
+```
+// get shift
+select * from shift where id = 60536;
+
+// free shift
+update shift set shifter_id = null, booker_id = null, booked_time = null where id = 60536;
+```
+
 ## Server logs
 
 To follow logs in real time, execute the following command:  
